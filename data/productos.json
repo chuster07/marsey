@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "marca": "Marsey · SEYTÚ Costa Rica",
+    "capacidad_catalogo": 93,
+    "moneda": "CRC",
+    "whatsapp": "50672161394"
+  },
+  "modelos_editoriales": [
+    {
+      "id": "m-primer-1",
+      "nombre": "Primer Facial",
+      "etiqueta": "ZONA T · POROS",
+      "subtitulo": "Preparación luminosa antes del maquillaje",
+      "imagen": "images/editorial/retrato-primer-1.webp",
+      "destacado": "TOP VENTAS"
+    },
+    {
+      "id": "m-serum-lavanda",
+      "nombre": "Sérum Hidratante",
+      "etiqueta": "ROSTRO · BRILLO NATURAL",
+      "subtitulo": "Ácido hialurónico y extractos botánicos",
+      "imagen": "images/editorial/hero-serum-lavanda.webp",
+      "destacado": "NUEVO"
+    },
+    {
+      "id": "m-primer-2",
+      "nombre": "Acabado Seda",
+      "etiqueta": "PIEL RADIANTE · CLIMA CR",
+      "subtitulo": "Textura ligera resistente a la humedad",
+      "imagen": "images/editorial/retrato-primer-2.webp",
+      "destacado": "EDITORIAL"
+    },
+    {
+      "id": "m-base-up",
+      "nombre": "Maquillaje UP+",
+      "etiqueta": "ROSTRO · WATERPROOF",
+      "subtitulo": "Alta cobertura con colágeno hidrolizado",
+      "imagen": "images/models/model-seytu-3.webp",
+      "destacado": "WATERPROOF"
+    },
+    {
+      "id": "m-tonico",
+      "nombre": "Tónico Hidratante",
+      "etiqueta": "ROSTRO · FRESCURA",
+      "subtitulo": "Equilibrio y luminosidad diaria",
+      "imagen": "images/models/model-seytu-1.webp",
+      "destacado": "RUTINA AM"
+    },
+    {
+      "id": "m-crema-dia",
+      "nombre": "Hidratación Día",
+      "etiqueta": "PIEL · BARRERA",
+      "subtitulo": "Nutrición suave sin sensación grasa",
+      "imagen": "images/models/model-seytu-2.webp",
+      "destacado": "BOTÁNICO"
+    },
+    {
+      "id": "m-labial-mate",
+      "nombre": "Labial Líquido Mate",
+      "etiqueta": "LABIOS · LARGA DURACIÓN",
+      "subtitulo": "Color intenso con vitamina E y argán",
+      "imagen": "images/models/model-seytu-5.webp",
+      "destacado": "FAVORITO"
+    }
+  ],
+  "productos": [
+    {
+      "id": "sy-primer-facial",
+      "nombre": "Primer Facial SEYTÚ",
+      "categoria": "Maquillaje",
+      "zona": "Rostro completo y Zona T",
+      "presentacion": "Envase 30 ml",
+      "precio_crc": 19500,
+      "descripcion": "Prepara y suaviza la textura de la piel minimizando poros y prolongando la duración del maquillaje en clima húmedo.",
+      "imagen": "images/editorial/retrato-primer-1.webp",
+      "badge": "Top Ventas"
+    },
+    {
+      "id": "sy-suero-hidratacion",
+      "nombre": "Suero de Hidratación Profunda",
+      "categoria": "Cuidado Facial",
+      "zona": "Rostro y cuello",
+      "presentacion": "Frasco 30 ml",
+      "precio_crc": 16950,
+      "descripcion": "Concentrado con ácido hialurónico de bajo peso molecular y aloe vera que rellena líneas finas y devuelve elasticidad.",
+      "imagen": "images/editorial/hero-serum-lavanda.webp",
+      "badge": "Best Seller"
+    },
+    {
+      "id": "sy-maquillaje-up",
+      "nombre": "Maquillaje Líquido UP+ Waterproof",
+      "categoria": "Maquillaje",
+      "zona": "Rostro completo",
+      "presentacion": "Airless 30 ml",
+      "precio_crc": 21900,
+      "descripcion": "Base líquida resistente al agua y sudor enriquecida con ácido hialurónico, colágeno hidrolizado y aceite de jojoba.",
+      "imagen": "images/models/model-seytu-3.webp",
+      "badge": "Waterproof"
+    },
+    {
+      "id": "sy-tonico-hidratante",
+      "nombre": "Tónico Hidratante Facial",
+      "categoria": "Cuidado Facial",
+      "zona": "Rostro limpio",
+      "presentacion": "Atomizador 147 ml",
+      "precio_crc": 14500,
+      "descripcion": "Refresca, tonifica y balancea el pH de la piel con hamamelis, aloe vera y extracto de pepino.",
+      "imagen": "images/models/model-seytu-1.webp",
+      "badge": "Rutina AM/PM"
+    },
+    {
+      "id": "sy-crema-dia",
+      "nombre": "Crema Facial con Protección Solar",
+      "categoria": "Cuidado Facial",
+      "zona": "Rostro y cuello",
+      "presentacion": "Tubo 50 g",
+      "precio_crc": 17800,
+      "descripcion": "Hidratación diaria de rápida absorción con extracto de uva, manteca de karité y filtro solar diario.",
+      "imagen": "images/models/model-seytu-2.webp",
+      "badge": "Uso Diario"
+    },
+    {
+      "id": "sy-omniplus-gel",
+      "nombre": "OmniPlus Gel Premium",
+      "categoria": "Cuidado Facial",
+      "zona": "Zonas sensibles e imperfecciones",
+      "presentacion": "Tubo 30 g",
+      "precio_crc": 12900,
+      "descripcion": "Gel regenerador botánico con extractos herbales, árnica y aloe vera ideal para pieles mixtas o con brotes.",
+      "imagen": "images/models/model-seytu-4.webp",
+      "badge": "Hombres y Mujeres"
+    },
+    {
+      "id": "sy-labial-mate",
+      "nombre": "Labial Líquido Mate Kenya Vergara",
+      "categoria": "Maquillaje",
+      "zona": "Labios",
+      "presentacion": "Aplicador 5.5 ml",
+      "precio_crc": 11500,
+      "descripcion": "Color de alta pigmentación y secado mate aterciopelado que no reseca gracias a la vitamina E y aceite de argán.",
+      "imagen": "images/models/model-seytu-5.webp",
+      "badge": "Larga Duración"
+    },
+    {
+      "id": "sy-rutina-bienestar",
+      "nombre": "Kit Rutina Completa SEYTÚ",
+      "categoria": "Corporal",
+      "zona": "Rostro y cuidado diario",
+      "presentacion": "Set personalizado",
+      "precio_crc": 48900,
+      "descripcion": "Combinación curada de limpieza, hidratación profunda y protección adaptada a tu tipo de piel.",
+      "imagen": "images/models/model-seytu-2.webp",
+      "badge": "Set Curado"
+    },
+    {
+      "id": "sy-cuidado-masculino",
+      "nombre": "Rutina Hidratante Masculina",
+      "categoria": "Hombres",
+      "zona": "Rostro y post-afeitado",
+      "presentacion": "Limpieza + Gel + Hidratante",
+      "precio_crc": 34500,
+      "descripcion": "Cuidado facial sin brillo ni perfume invasivo para hombres: limpia poros, calma irritación y protege la piel.",
+      "imagen": "images/models/model-seytu-4.webp",
+      "badge": "Línea Hombres"
+    },
+    {
+      "id": "sy-shampoo-especial",
+      "nombre": "Shampoo de Cuidado Especial",
+      "categoria": "Capilar",
+      "zona": "Cuero cabelludo y cabello",
+      "presentacion": "Botella 300 ml",
+      "precio_crc": 14500,
+      "descripcion": "Fórmula sin parabenos con biotina y extractos botánicos que fortalece la fibra capilar y controla la caída.",
+      "imagen": "images/editorial/retrato-primer-2.webp",
+      "badge": "Sin Parabenos"
+    }
+  ]
+}

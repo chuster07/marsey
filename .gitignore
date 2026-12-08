@@ -1,0 +1,6 @@
+*.pdf
+*.png
+!images/logo-marsey.png
+!images/favicon-marsey.png
+images/logo-marsey-original.jpg
+.vercel
