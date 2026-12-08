@@ -50,21 +50,123 @@
   document.getElementById('modalCloseBtn')?.addEventListener('click', closeModal);
   modal?.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
 
-  // Full-screen zoom lightbox when clicking product image inside modal
+  // Full-screen zoom lightbox (100% -> 320%) with pan & wheel support
   const lb = document.getElementById('lightboxOverlay');
   const lbImg = document.getElementById('lightboxImg');
+  const lbStage = document.getElementById('lbStage');
+  const lbZoomLevel = document.getElementById('lbZoomLevel');
+  let lbScale = 1.5;
+
+  function applyLightboxZoom(nextScale) {
+    lbScale = Math.max(1, Math.min(3.5, Number(nextScale.toFixed(2))));
+    if (lbImg) {
+      lbImg.style.height = `${Math.round(88 * lbScale)}vh`;
+    }
+    if (lbZoomLevel) {
+      lbZoomLevel.textContent = `${Math.round(lbScale * 100)}%`;
+    }
+  }
+
+  function openLightbox(src, altText) {
+    if (!src || !lb || !lbImg) return;
+    lbImg.src = src;
+    lbImg.alt = altText || 'Vista ampliada SEYTÚ';
+    const initialZoom = window.innerWidth < 640 ? 1.55 : 1.85;
+    applyLightboxZoom(initialZoom);
+    lb.classList.add('open');
+    if (lbStage) {
+      requestAnimationFrame(() => {
+        lbStage.scrollLeft = Math.max(0, (lbStage.scrollWidth - lbStage.clientWidth) / 2);
+        lbStage.scrollTop = 0;
+      });
+    }
+  }
+
+  function closeLightbox() {
+    lb?.classList.remove('open');
+  }
+
   document.getElementById('modalImgWrap')?.addEventListener('click', () => {
-    const src = document.getElementById('modalImg')?.src;
-    if (src && lb && lbImg) {
-      lbImg.src = src;
-      lb.classList.add('open');
+    const img = document.getElementById('modalImg');
+    openLightbox(img?.src, img?.alt);
+  });
+  document.getElementById('modalZoomBtn')?.addEventListener('click', () => {
+    const img = document.getElementById('modalImg');
+    openLightbox(img?.src, img?.alt);
+  });
+
+  // Also allow zooming any page of the interactive magazine flipbook
+  ['flipLeftImg', 'flipRightImg'].forEach((id) => {
+    const el = document.getElementById(id);
+    if (el) {
+      el.style.cursor = 'zoom-in';
+      el.title = 'Toca para ampliar con zoom';
+      el.addEventListener('click', () => openLightbox(el.src, el.alt));
     }
   });
-  lb?.addEventListener('click', () => lb.classList.remove('open'));
+
+  document.getElementById('lbZoomIn')?.addEventListener('click', (e) => {
+    e.stopPropagation();
+    applyLightboxZoom(lbScale + 0.4);
+  });
+  document.getElementById('lbZoomOut')?.addEventListener('click', (e) => {
+    e.stopPropagation();
+    applyLightboxZoom(lbScale - 0.4);
+  });
+  document.getElementById('lbZoomReset')?.addEventListener('click', (e) => {
+    e.stopPropagation();
+    applyLightboxZoom(1);
+  });
+  document.getElementById('lbClose')?.addEventListener('click', (e) => {
+    e.stopPropagation();
+    closeLightbox();
+  });
+
+  lbImg?.addEventListener('dblclick', (e) => {
+    e.stopPropagation();
+    applyLightboxZoom(lbScale < 2 ? 2.4 : 1);
+  });
+
+  lbStage?.addEventListener('wheel', (e) => {
+    if (!lb?.classList.contains('open')) return;
+    e.preventDefault();
+    const delta = e.deltaY < 0 ? 0.25 : -0.25;
+    applyLightboxZoom(lbScale + delta);
+  }, { passive: false });
+
+  // Click-and-drag panning inside zoomed lightbox
+  if (lbStage) {
+    let isDragging = false;
+    let startX = 0, startY = 0, startScrollLeft = 0, startScrollTop = 0;
+    lbStage.addEventListener('mousedown', (e) => {
+      if (e.target === lbStage) { closeLightbox(); return; }
+      isDragging = true;
+      lbStage.classList.add('dragging');
+      startX = e.pageX;
+      startY = e.pageY;
+      startScrollLeft = lbStage.scrollLeft;
+      startScrollTop = lbStage.scrollTop;
+    });
+    window.addEventListener('mousemove', (e) => {
+      if (!isDragging) return;
+      e.preventDefault();
+      lbStage.scrollLeft = startScrollLeft - (e.pageX - startX);
+      lbStage.scrollTop = startScrollTop - (e.pageY - startY);
+    });
+    window.addEventListener('mouseup', () => {
+      isDragging = false;
+      lbStage.classList.remove('dragging');
+    });
+  }
+
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
-      lb?.classList.remove('open');
-      closeModal();
+      if (lb?.classList.contains('open')) closeLightbox();
+      else closeModal();
+    } else if (lb?.classList.contains('open') && (e.key === '+' || e.key === '=')) {
+      applyLightboxZoom(lbScale + 0.4);
+    } else if (lb?.classList.contains('open') && e.key === '-') {
+      applyLightboxZoom(lbScale - 0.4);
     }
   });
 

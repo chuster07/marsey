@@ -516,24 +516,35 @@
   <div id="productModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-card">
       <button id="modalCloseBtn" class="modal-close" type="button" aria-label="Cerrar">✕</button>
-      <div id="modalImgWrap" class="modal-img-wrap" title="Toca para ampliar a pantalla completa">
+      <div id="modalImgWrap" class="modal-img-wrap" title="Toca para abrir con zoom hasta 300%">
         <img id="modalImg" src="images/editorial/hero-serum-lavanda.webp" alt="Producto SEYTÚ" />
-        <span class="zoom-hint">🔍 Toca la imagen para ampliar</span>
+        <span class="zoom-hint">🔍 Ampliar con Zoom (hasta 300%)</span>
       </div>
       <div class="modal-info">
-        <span id="modalZone" class="product-zone"></span>
-        <h3 id="modalTitle" style="font-size:1.55rem;line-height:1.15;"></h3>
-        <p id="modalDesc" style="color:var(--ink-muted);font-size:0.94rem;"></p>
+        <span id="modalZone" class="product-zone" style="font-size:0.84rem;"></span>
+        <h3 id="modalTitle" style="font-size:1.75rem;line-height:1.15;"></h3>
+        <p id="modalDesc" style="color:var(--ink-muted);font-size:1.05rem;line-height:1.55;"></p>
         <ul id="modalBenefits" class="modal-benefits"></ul>
-        <strong id="modalPrice" style="font-size:1.15rem;margin-top:0.35rem;"></strong>
-        <a id="modalWaBtn" class="btn btn-orchid" href="#" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+        <strong id="modalPrice" style="font-size:1.32rem;margin-top:0.35rem;"></strong>
+        <button id="modalZoomBtn" class="btn btn-soft" type="button" style="width:100%;justify-content:center;font-size:0.96rem;">🔍 Acercar ficha del catálogo (Zoom 350%)</button>
+        <a id="modalWaBtn" class="btn btn-orchid" href="#" target="_blank" rel="noopener" style="font-size:1rem;">Pedir por WhatsApp</a>
       </div>
     </div>
   </div>
 
-  <!-- LIGHTBOX DE AMPLIACIÓN A PANTALLA COMPLETA -->
-  <div id="lightboxOverlay" class="lightbox-overlay" role="dialog" aria-label="Imagen ampliada">
-    <img id="lightboxImg" src="" alt="Vista ampliada" />
+  <!-- LIGHTBOX DE AMPLIACIÓN CON ZOOM INTERACTIVO (100% - 300%) -->
+  <div id="lightboxOverlay" class="lightbox-overlay" role="dialog" aria-modal="true" aria-label="Vista ampliada con zoom">
+    <div class="lb-toolbar" id="lbToolbar">
+      <button type="button" class="lb-btn" id="lbZoomOut" aria-label="Alejar">−</button>
+      <span class="lb-level" id="lbZoomLevel">150%</span>
+      <button type="button" class="lb-btn" id="lbZoomIn" aria-label="Acercar">+</button>
+      <button type="button" class="lb-btn lb-btn-reset" id="lbZoomReset" aria-label="Ajustar a pantalla">100%</button>
+      <button type="button" class="lb-btn lb-btn-close" id="lbClose" aria-label="Cerrar">✕</button>
+    </div>
+    <div class="lb-stage" id="lbStage">
+      <img id="lightboxImg" src="" alt="Vista ampliada" draggable="false" />
+    </div>
+    <div class="lb-tip">Usa + / − o la rueda del mouse para acercar · Arrastra para moverte</div>
   </div>
 
   <footer class="site-footer">
