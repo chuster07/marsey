@@ -4,3 +4,7 @@ images/editorial/*.png
 images/models/*.png
 
 .impeccable/
+
+*.mp4
+*.zip
+PROMPT.txt

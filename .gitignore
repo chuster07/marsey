@@ -7,3 +7,7 @@ images/logo-marsey-original.jpg
 .vercel
 
 .impeccable/
+
+*.mp4
+*.zip
+PROMPT.txt
