@@ -226,6 +226,254 @@ export const BLOG_POSTS: BlogPostMarsey[] = [
       "sy-suero-facial-de-hidratacion-profunda-con-aloe-vera",
     ],
   },
+  {
+    slug: "rutina-piel-grasa-acne-costa-rica-seytu",
+    titulo: "Rutina ideal para piel grasa o con tendencia al brillo en Costa Rica",
+    resumen:
+      "Cómo equilibrar la producción de sebo en clima cálido sin resecar la barrera cutánea usando limpieza suave y geles ligeros.",
+    fecha: "2026-12-01",
+    categoria: "Cuidado Facial",
+    lecturaMin: 5,
+    keywords: [
+      "piel grasa Costa Rica",
+      "espuma limpiadora facial SEYTÚ",
+      "control de brillo rostro",
+    ],
+    contenido: [
+      {
+        subtitulo: "Por qué no debes resecar la piel grasa",
+        parrafo:
+          "Usar jabones agresivos provoca efecto rebote: la piel produce aún más grasa para protegerse. La clave es una espuma limpiadora con aloe vera y moringa que retire impurezas manteniendo el pH balanceado.",
+      },
+      {
+        subtitulo: "Hidratación ligera y acabado mate",
+        parrafo:
+          "Aplica OmniPlus Gel Premium en zonas propensas a imperfecciones y sella con un suero ligero en lugar de cremas densas antes del protector solar.",
+      },
+    ],
+    productosRecomendados: [
+      "sy-espuma-limpiadora-facial",
+      "sy-omniplus-gel-premium",
+      "sy-primer-facial-seytu",
+    ],
+  },
+  {
+    slug: "cuidado-contorno-de-ojos-ojeras-lineas-expresion",
+    titulo: "Cómo cuidar el contorno de ojos: ojeras, bolsas y líneas finas",
+    resumen:
+      "Técnica correcta de aplicación y activos clave como péptidos, ácido hialurónico y aloe vera para una mirada descansada.",
+    fecha: "2026-11-29",
+    categoria: "Cuidado Facial",
+    lecturaMin: 4,
+    keywords: [
+      "suero contorno de ojos SEYTÚ",
+      "ojeras y bolsas Costa Rica",
+      "cuidado contorno ojos",
+    ],
+    contenido: [
+      {
+        subtitulo: "Usa siempre el dedo anular",
+        parrafo:
+          "La piel alrededor de los ojos es hasta cinco veces más delgada que la del resto del rostro. Aplica el suero con toques suaves desde el lagrimal hacia la sien sin arrastrar la piel.",
+      },
+      {
+        subtitulo: "Constancia mañana y noche",
+        parrafo:
+          "Usar el Suero para Contorno de Ojos antes del corrector evita que el maquillaje se acumule en líneas de expresión durante el día.",
+      },
+    ],
+    productosRecomendados: [
+      "sy-suero-facial-de-hidratacion-profunda-con-aloe-vera",
+      "sy-tonico-hidratante",
+      "sy-crema-hidratante-de-dia-fps-20",
+    ],
+  },
+  {
+    slug: "labiales-mate-larga-duracion-sin-resecar-labios",
+    titulo: "Labiales líquidos mate de larga duración que no resecan los labios",
+    resumen:
+      "Trucos de exfoliación, hidratación previa y aplicación para lucir color aterciopelado por horas con vitamina E y aceite de argán.",
+    fecha: "2026-11-26",
+    categoria: "Maquillaje",
+    lecturaMin: 4,
+    keywords: [
+      "labial mate Kenya Vergara SEYTÚ",
+      "labiales larga duración Costa Rica",
+      "maquillaje labios waterproof",
+    ],
+    contenido: [
+      {
+        subtitulo: "Prepara tus labios en 60 segundos",
+        parrafo:
+          "Retira células muertas suavemente una vez por semana e hidrata unos minutos antes de maquillar. Retira el exceso de bálsamo con un pañuelo antes de aplicar el labial líquido mate.",
+      },
+      {
+        subtitulo: "Capas finas para máxima fijación",
+        parrafo:
+          "Una sola capa uniforme de Labial Líquido Mate Kenya Vergara ofrece pigmentación intensa, secado rápido y confort gracias a su contenido de vitamina E.",
+      },
+    ],
+    productosRecomendados: [
+      "sy-labial-liquido-mate-kenya-vergara-8-tonos",
+      "sy-maquillaje-liquido-up-fps-15-9-tonos",
+      "sy-primer-facial-seytu",
+    ],
+  },
+  {
+    slug: "protector-solar-facial-fps-50-diario-costa-rica",
+    titulo: "Protector solar facial FPS 50: por qué usarlo incluso en días nublados",
+    resumen:
+      "La radiación UV en Costa Rica atraviesa las nubes y ventanas. Aprende cuánto aplicar y cómo reaplicar sobre el maquillaje.",
+    fecha: "2026-11-23",
+    categoria: "Corporal",
+    lecturaMin: 4,
+    keywords: [
+      "protector solar facial FPS 50 SEYTÚ",
+      "protección solar Costa Rica",
+      "prevenir manchas solares",
+    ],
+    contenido: [
+      {
+        subtitulo: "La regla de los dos dedos",
+        parrafo:
+          "Para alcanzar el factor de protección indicado en la etiqueta, aplica la cantidad equivalente a dos líneas sobre los dedos índice y medio cubriendo rostro, orejas y cuello.",
+      },
+      {
+        subtitulo: "Reaplicación inteligente",
+        parrafo:
+          "Reaplica cada 3 horas si estás al aire libre o frente a ventanas soleadas. El Maquillaje Compacto 2 en 1 ayuda a retocar el acabado mate durante el día.",
+      },
+    ],
+    productosRecomendados: [
+      "sy-protector-solar-facial-fps-50",
+      "sy-crema-hidratante-de-dia-fps-20",
+      "sy-maquillaje-compacto-2-en-1-8-tonos",
+    ],
+  },
+  {
+    slug: "cuidado-capilar-sin-parabenos-caida-cabello",
+    titulo: "Cuidado capilar sin parabenos: cómo fortalecer el cabello en clima tropical",
+    resumen:
+      "Humedad, sol y calor debilitan la fibra capilar. Descubre cómo lavar, nutrir y reparar puntas con extractos herbales SEYTÚ.",
+    fecha: "2026-11-20",
+    categoria: "Capilar",
+    lecturaMin: 5,
+    keywords: [
+      "shampoo sin parabenos SEYTÚ",
+      "cuidado capilar Costa Rica",
+      "fortalecer cabello quebradizo",
+    ],
+    contenido: [
+      {
+        subtitulo: "Limpieza del cuero cabelludo sin sulfatos agresivos",
+        parrafo:
+          "Masajea el cuero cabelludo con las yemas de los dedos usando agua tibia o fresca para activar la microcirculación y evitar el exceso de frizz.",
+      },
+      {
+        subtitulo: "Hidratación de medios a puntas",
+        parrafo:
+          "Complementa con acondicionador o mascarilla reparadora una o dos veces por semana para sellar la cutícula y proteger frente a herramientas de calor.",
+      },
+    ],
+    productosRecomendados: [
+      "sy-tonico-hidratante",
+      "sy-protector-solar-facial-fps-50",
+      "sy-suero-facial-de-hidratacion-profunda-con-aloe-vera",
+    ],
+  },
+  {
+    slug: "desmaquillado-doble-limpieza-noche-seytu",
+    titulo: "Doble limpieza nocturna: el secreto para una piel luminosa al despertar",
+    resumen:
+      "Cómo retirar correctamente maquillaje waterproof y protector solar sin irritar ojos ni pestañas.",
+    fecha: "2026-11-17",
+    categoria: "Cuidado Facial",
+    lecturaMin: 4,
+    keywords: [
+      "desmaquillante ojos SEYTÚ",
+      "doble limpieza facial",
+      "rutina nocturna skincare",
+    ],
+    contenido: [
+      {
+        subtitulo: "Primer paso: disolver el maquillaje resistente al agua",
+        parrafo:
+          "Antes de lavar con espuma, retira labiales mate, máscara de pestañas y base waterproof con un desmaquillante suave que no requiera frotar.",
+      },
+      {
+        subtitulo: "Segundo paso: limpieza profunda e hidratación",
+        parrafo:
+          "Lava el rostro con loción o espuma limpiadora, aplica tónico y cierra con tu suero hidratante para aprovechar la regeneración nocturna de la piel.",
+      },
+    ],
+    productosRecomendados: [
+      "sy-locion-limpiadora-facial",
+      "sy-espuma-limpiadora-facial",
+      "sy-suero-facial-de-hidratacion-profunda-con-aloe-vera",
+    ],
+  },
+  {
+    slug: "maquillaje-natural-oficina-5-minutos-seytu",
+    titulo: "Maquillaje natural para oficina o teletrabajo en 5 minutos",
+    resumen:
+      "Rutina exprés con pocos productos multifunción para verte fresca, prolija y protegida todo el día.",
+    fecha: "2026-11-14",
+    categoria: "Maquillaje",
+    lecturaMin: 3,
+    keywords: [
+      "maquillaje natural 5 minutos",
+      "maquillaje compacto 2 en 1 SEYTÚ",
+      "rutina rápida maquillaje",
+    ],
+    contenido: [
+      {
+        subtitulo: "Unifica el tono en segundos",
+        parrafo:
+          "Tras tu hidratante con FPS, aplica el Maquillaje Compacto 2 en 1 con esponja seca para cobertura ligera o húmeda para un acabado más pulido.",
+      },
+      {
+        subtitulo: "Toque de color en labios y mejillas",
+        parrafo:
+          "Define pestañas y añade un labial mate en tono neutro para iluminar el rostro frente a cámara o en reuniones presenciales.",
+      },
+    ],
+    productosRecomendados: [
+      "sy-maquillaje-compacto-2-en-1-8-tonos",
+      "sy-labial-liquido-mate-kenya-vergara-8-tonos",
+      "sy-crema-hidratante-de-dia-fps-20",
+    ],
+  },
+  {
+    slug: "cuidado-facial-hombres-rutina-sencilla-seytu",
+    titulo: "Cuidado facial para hombres: rutina práctica de 3 pasos sin complicaciones",
+    resumen:
+      "Limpieza, hidratación y protección solar pensadas para piel masculina, irritación post-afeitado y exposición diaria al sol.",
+    fecha: "2026-11-11",
+    categoria: "Cuidado Facial",
+    lecturaMin: 4,
+    keywords: [
+      "skincare hombres Costa Rica",
+      "cuidado facial masculino SEYTÚ",
+      "irritación afeitado aloe vera",
+    ],
+    contenido: [
+      {
+        subtitulo: "Paso 1: Limpieza que evita poros obstruidos",
+        parrafo:
+          "La piel masculina suele ser más gruesa y producir más grasa. Lavar el rostro con espuma o loción limpiadora mañana y noche previene puntos negros e irritación.",
+      },
+      {
+        subtitulo: "Paso 2 y 3: Calma post-afeitado y FPS 50",
+        parrafo:
+          "El OmniPlus Gel Premium calma rojeces tras el afeitado sin dejar sensación grasosa, y el protector solar FPS 50 protege al conducir o trabajar al aire libre.",
+      },
+    ],
+    productosRecomendados: [
+      "sy-locion-limpiadora-facial",
+      "sy-omniplus-gel-premium",
+      "sy-protector-solar-facial-fps-50",
+    ],
+  },
 ];
 
 export function formatCRC(amount: number): string {
