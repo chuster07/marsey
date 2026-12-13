@@ -1,0 +1,21 @@
+# Marsey Costa Rica — Cosmética Botánica SEYTÚ
+
+> Portal independiente en Costa Rica especializado en maquillaje waterproof, cuidado facial hipoalergénico y cosmética botánica SEYTÚ.
+
+## Información Clave
+- Catálogo: 82 productos SEYTÚ con precios oficiales en colones costarricenses (₡)
+- Envíos: Todo Costa Rica (GAM y zonas rurales) + retiro coordinado en CEDIS
+- WhatsApp Oficial: https://wa.me/50672161394
+- Correo: chuster2019@vitalessencecr.com
+
+## Secciones Principales
+- Portada y Catálogo: /
+- Categorías: /categorias/maquillaje, /categorias/cuidado-facial, /categorias/capilar, /categorias/corporal, /categorias/system, /categorias/kits
+- Blog de Guías SEYTÚ: /blog
+- Envíos: /envios
+- Garantías: /garantias
+- Sobre Nosotros: /nosotros
+- Contacto: /contacto
+- Política de Privacidad: /privacidad
+- Aviso Sanitario: /aviso-sanitario
+- Sitemap XML: /sitemap.xml
