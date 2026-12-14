@@ -20,39 +20,39 @@ export default function PlaneOutro() {
 
     const ctx = gsap.context(() => {
       gsap.set(centerCardRef.current, {
-        yPercent: 115,
-        scale: 0.74,
-        rotateX: 26,
-        rotateY: -8,
+        yPercent: 48,
+        scale: 0.82,
+        rotateX: 20,
+        rotateY: -6,
         transformPerspective: 1200,
       });
 
       if (leftCardRef.current) {
         gsap.set(leftCardRef.current, {
-          yPercent: 135,
-          xPercent: -12,
-          rotateY: 22,
-          rotateZ: -6,
-          scale: 0.75,
+          yPercent: 62,
+          xPercent: -10,
+          rotateY: 18,
+          rotateZ: -5,
+          scale: 0.8,
           transformPerspective: 1200,
         });
       }
 
       if (rightCardRef.current) {
         gsap.set(rightCardRef.current, {
-          yPercent: 145,
-          xPercent: 12,
-          rotateY: -22,
-          rotateZ: 6,
-          scale: 0.75,
+          yPercent: 68,
+          xPercent: 10,
+          rotateY: -18,
+          rotateZ: 5,
+          scale: 0.8,
           transformPerspective: 1200,
         });
       }
 
       if (leftTextRef.current)
-        gsap.set(leftTextRef.current, { y: 80, opacity: 0 });
+        gsap.set(leftTextRef.current, { y: 30, opacity: 0.45 });
       if (rightTextRef.current)
-        gsap.set(rightTextRef.current, { y: 80, opacity: 0 });
+        gsap.set(rightTextRef.current, { y: 30, opacity: 0.45 });
 
       const toCenterY = gsap.quickTo(centerCardRef.current, "yPercent", {
         duration: 0.75,
@@ -156,27 +156,27 @@ export default function PlaneOutro() {
         onUpdate: (self) => {
           const p = self.progress;
 
-          // Mismo recorrido vertical envolvente en 3D que hacía el avión, ahora con los retratos SEYTÚ
-          toCenterY(gsap.utils.interpolate(115, -105, p));
-          const arcScale = 0.78 + Math.sin(p * Math.PI) * 0.34;
+          // Mismo recorrido vertical envolvente en 3D sin pantalla vacía al inicio
+          toCenterY(gsap.utils.interpolate(48, -95, p));
+          const arcScale = 0.84 + Math.sin(p * Math.PI) * 0.28;
           toCenterScale(arcScale);
-          toCenterRotX(gsap.utils.interpolate(26, -20, p));
-          toCenterRotY(gsap.utils.interpolate(-10, 10, p));
+          toCenterRotX(gsap.utils.interpolate(20, -18, p));
+          toCenterRotY(gsap.utils.interpolate(-8, 8, p));
 
-          if (toLeftCardY) toLeftCardY(gsap.utils.interpolate(145, -125, p));
-          if (toLeftCardRotY) toLeftCardRotY(gsap.utils.interpolate(24, 6, p));
+          if (toLeftCardY) toLeftCardY(gsap.utils.interpolate(62, -110, p));
+          if (toLeftCardRotY) toLeftCardRotY(gsap.utils.interpolate(20, 4, p));
 
-          if (toRightCardY) toRightCardY(gsap.utils.interpolate(165, -115, p));
+          if (toRightCardY) toRightCardY(gsap.utils.interpolate(68, -105, p));
           if (toRightCardRotY)
-            toRightCardRotY(gsap.utils.interpolate(-24, -6, p));
+            toRightCardRotY(gsap.utils.interpolate(-20, -4, p));
 
-          const leftP = gsap.utils.clamp(0, 1, (p - 0.08) / 0.2);
-          if (toLeftY) toLeftY(gsap.utils.interpolate(80, 0, leftP));
-          if (toLeftOpacity) toLeftOpacity(leftP);
+          const leftP = gsap.utils.clamp(0, 1, p / 0.18);
+          if (toLeftY) toLeftY(gsap.utils.interpolate(30, 0, leftP));
+          if (toLeftOpacity) toLeftOpacity(0.45 + 0.55 * leftP);
 
-          const rightP = gsap.utils.clamp(0, 1, (p - 0.12) / 0.2);
-          if (toRightY) toRightY(gsap.utils.interpolate(80, 0, rightP));
-          if (toRightOpacity) toRightOpacity(rightP);
+          const rightP = gsap.utils.clamp(0, 1, (p - 0.04) / 0.18);
+          if (toRightY) toRightY(gsap.utils.interpolate(30, 0, rightP));
+          if (toRightOpacity) toRightOpacity(0.45 + 0.55 * rightP);
 
           const bgP = gsap.utils.clamp(0, 1, (p - 0.72) / 0.28);
           if (toBg) toBg(bgP);

@@ -8,8 +8,8 @@
 :root {
   --light: #fff;
   --dark: #111111;
-  --plane-bg: #f5efe2;
-  --plane-text-color: #111111;
+  --plane-bg: #090909;
+  --plane-text-color: #f7f3eb;
   --marsey-orchid: #c99628;
   --marsey-orchid-deep: #9e7318;
   --marsey-lavender: #e8d5a3;
@@ -166,8 +166,8 @@ section {
   pointer-events: none;
   background: linear-gradient(
     to bottom,
-    rgba(0, 0, 0, 0) 0%,
-    rgba(232, 223, 247, 1) 100%
+    rgba(9, 9, 9, 0) 0%,
+    rgba(9, 9, 9, 1) 100%
   );
 }
 
@@ -298,9 +298,9 @@ section {
 
   background: linear-gradient(
     to bottom,
-    rgba(232, 223, 247, 0) 0%,
-    rgba(232, 223, 247, 0.55) 45%,
-    rgba(232, 223, 247, 1) 100%
+    rgba(9, 9, 9, 0) 0%,
+    rgba(9, 9, 9, 0.6) 45%,
+    rgba(9, 9, 9, 1) 100%
   );
 
   filter: blur(14px);
@@ -334,9 +334,9 @@ section {
       ),
       linear-gradient(
         to bottom,
-        rgba(232, 223, 247, 0) 0%,
-        rgba(232, 223, 247, 0.65) 55%,
-        rgba(232, 223, 247, 1) 100%
+        rgba(9, 9, 9, 0) 0%,
+        rgba(9, 9, 9, 0.65) 55%,
+        rgba(9, 9, 9, 1) 100%
       );
     filter: blur(10px);
     transform: translateY(10px);
