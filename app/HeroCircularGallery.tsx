@@ -14,15 +14,21 @@ import CircularGallery, {
 
 const GALLERY_ITEMS = [
   { image: "/images/models/glam-01.webp", text: "Labial Mate Cereza SEYTÚ" },
+  { image: "/images/models/model-seytu-3.webp", text: "Maquillaje UP+ Waterproof" },
   { image: "/images/models/glam-02.webp", text: "Delineador & Mirada Intensa" },
-  { image: "/images/models/glam-03.webp", text: "Maquillaje UP+ Waterproof" },
+  { image: "/images/editorial/hero-serum-lavanda.webp", text: "Suero Hidratación Profunda" },
   { image: "/images/models/glam-04.webp", text: "Labial Rojo Larga Duración" },
-  { image: "/images/models/glam-05.webp", text: "Primer Facial Acabado Seda" },
-  { image: "/images/models/glam-06.webp", text: "Polvo Compacto 2 en 1" },
-  { image: "/images/models/glam-07.webp", text: "Suero Hidratación Profunda" },
-  { image: "/images/models/glam-08.webp", text: "Rubor & Luminosidad Botánica" },
-  { image: "/images/models/glam-09.webp", text: "Sombras de Alta Pigmentación" },
+  { image: "/images/models/model-seytu-1.webp", text: "Tónico Hidratante Botánico" },
+  { image: "/images/models/glam-03.webp", text: "Polvo Compacto 2 en 1" },
+  { image: "/images/editorial/retrato-primer-1.webp", text: "Primer Facial Acabado Seda" },
+  { image: "/images/models/glam-09.webp", text: "Sombras Alta Pigmentación" },
+  { image: "/images/models/model-seytu-5.webp", text: "Labial Kenya Vergara" },
+  { image: "/images/models/model-camila.webp", text: "Crema Facial FPS 20" },
   { image: "/images/models/glam-10.webp", text: "Colección Glam SEYTÚ" },
+  { image: "/images/editorial/modelo-sol-seytu.webp", text: "Protector Solar FPS 50" },
+  { image: "/images/models/model-seytu-4.webp", text: "OmniPlus Gel Premium" },
+  { image: "/images/models/model-sofia.webp", text: "Rutina Piel Radiante" },
+  { image: "/images/models/model-seytu-2.webp", text: "Barrera Hidratante Día" },
 ];
 
 const ENTER_START = 0.3;

@@ -237,7 +237,7 @@ export default function PlaneOutro() {
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/models/glam-01.webp"
+                src="/images/models/model-seytu-3.webp"
                 alt="Maquillaje Waterproof SEYTÚ"
                 className="h-full w-full object-cover object-top"
               />
@@ -249,7 +249,7 @@ export default function PlaneOutro() {
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/models/glam-04.webp"
+                src="/images/models/glam-01.webp"
                 alt="Modelo Editorial Marsey SEYTÚ"
                 className="h-full w-full object-cover object-top"
               />
@@ -267,7 +267,7 @@ export default function PlaneOutro() {
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/models/glam-02.webp"
+                src="/images/models/model-seytu-5.webp"
                 alt="Labial Mate SEYTÚ"
                 className="h-full w-full object-cover object-top"
               />
