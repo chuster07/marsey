@@ -143,16 +143,25 @@ export default function Hero() {
                 "radial-gradient(65% 42% at 50% 20%, rgba(212, 164, 55, 0.22) 0%, rgba(16, 14, 11, 0.94) 55%, #090909 100%), linear-gradient(180deg, #12100c 0%, #0a0a0a 52%, #090909 100%)",
             }}
           >
-            {/* Una sola modelo protagonista encuadrada completa (ojos verdes + labios rojos) dentro del arco dorado */}
+            {/* Retrato ovalado con borde difuminado luminoso que llena el arco dorado sin cortes cuadrados */}
             <div className="hero-window-portrait sticky top-0 flex h-[100svh] w-full items-center justify-center overflow-hidden bg-[#090909]">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src="/images/models/glam-04.webp"
-                alt="Modelo Editorial Marsey SEYTÚ"
-                className="h-[76svh] w-auto max-w-none object-contain"
-              />
-              <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_48%,transparent_28%,rgba(9,9,9,0.72)_100%)]" />
-              <div className="pointer-events-none absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#090909] to-transparent" />
+              <div
+                className="relative h-[86svh] w-[58svh] max-w-[82vw] overflow-hidden rounded-full shadow-[0_0_90px_rgba(212,164,55,0.35)]"
+                style={{
+                  WebkitMaskImage:
+                    "radial-gradient(ellipse 50% 50% at 50% 50%, #000 72%, transparent 100%)",
+                  maskImage:
+                    "radial-gradient(ellipse 50% 50% at 50% 50%, #000 72%, transparent 100%)",
+                }}
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/images/models/glam-04.webp"
+                  alt="Modelo Editorial Marsey SEYTÚ"
+                  className="h-full w-full object-cover object-center"
+                />
+                <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_48%,rgba(9,9,9,0.55)_100%)]" />
+              </div>
             </div>
           </div>
         </div>
