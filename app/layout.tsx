@@ -4,6 +4,7 @@ import "./globals.css";
 import MarseyAnalytics from "@/components/MarseyAnalytics";
 import MarseyChatWidget from "@/components/MarseyChatWidget";
 import MarseyAnnotator from "@/components/MarseyAnnotator";
+import MarseyMegaNav from "@/components/MarseyMegaNav";
 import {
   GSC_VERIFICATION,
   SITE_NAME,
@@ -104,6 +105,7 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <MarseyMegaNav />
         {children}
         <MarseyAnalytics />
         <MarseyChatWidget />
