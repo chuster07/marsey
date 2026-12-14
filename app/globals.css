@@ -32,18 +32,26 @@
 .text-metallic-gold {
   background: linear-gradient(
     110deg,
-    #8f671e 0%,
-    #e6c36a 24%,
-    #fff9e0 48%,
-    #d4a437 72%,
-    #7e5814 100%
+    #c9972c 0%,
+    #ffe89e 26%,
+    #ffffff 48%,
+    #f5cf6b 72%,
+    #b8841c 100%
   );
   background-size: 220% auto;
-  animation: marseyMetallicShimmer 5.5s ease-in-out infinite;
+  animation: marseyMetallicShimmer 4.5s ease-in-out infinite;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  filter: drop-shadow(0 4px 20px rgba(212, 164, 55, 0.4));
+  filter: drop-shadow(0 0 16px rgba(255, 224, 130, 0.55));
+}
+
+.text-metallic-gold:hover,
+.catalogo-name:hover,
+.catalogo-price:hover,
+.editorial-label:hover {
+  filter: brightness(1.22) drop-shadow(0 0 22px rgba(255, 232, 158, 0.8));
+  transition: filter 0.25s ease;
 }
 
 .text-metallic-silver {

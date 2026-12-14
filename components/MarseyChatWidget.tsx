@@ -70,7 +70,7 @@ export default function MarseyChatWidget() {
   };
 
   return (
-    <div className="fixed bottom-5 right-5 z-50 font-sans">
+    <div className="fixed bottom-5 left-5 z-50 font-sans">
       {open ? (
         <div className="flex h-[460px] w-[340px] max-w-[92vw] flex-col overflow-hidden rounded-2xl border border-[#d4a437]/30 bg-[#111111] text-white shadow-2xl">
           <div className="flex items-center justify-between border-b border-[#d4a437]/30 bg-[#181510] px-4 py-3">
