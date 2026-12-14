@@ -31,7 +31,7 @@ export default function NosotrosPage() {
         <div className="flex flex-wrap gap-3 pt-2">
           <Link
             href="/#catalogo"
-            className="rounded-full bg-[#7b3fc4] px-6 py-3 text-sm font-semibold text-white hover:bg-[#9354e0]"
+            className="rounded-full bg-[#c99628] px-6 py-3 text-sm font-semibold text-white hover:bg-[#e2b84c]"
           >
             Explorar catálogo de 82 productos
           </Link>
@@ -39,7 +39,7 @@ export default function NosotrosPage() {
             href={buildWhatsAppUrl("Hola Marsey, quiero conocer más sobre sus rutinas SEYTÚ.")}
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-full border border-purple-200/25 px-6 py-3 text-sm text-purple-100 hover:bg-white/10"
+            className="rounded-full border border-[#d4a437]/30 px-6 py-3 text-sm text-[#f7f3eb] hover:bg-white/10"
           >
             Hablar por WhatsApp
           </a>

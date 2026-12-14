@@ -14,7 +14,7 @@ export default function BlogHubPage() {
   return (
     <MarseySubpageShell>
       <div className="mb-10">
-        <p className="text-xs font-semibold uppercase tracking-widest text-purple-300">
+        <p className="text-xs font-semibold uppercase tracking-widest text-[#d4a437]">
           Revista Editorial · Marsey Costa Rica
         </p>
         <h1 className="mt-2 text-3xl font-semibold leading-tight text-white md:text-4xl">
@@ -30,10 +30,10 @@ export default function BlogHubPage() {
         {BLOG_POSTS.map((post) => (
           <article
             key={post.slug}
-            className="flex flex-col justify-between rounded-2xl border border-purple-200/15 bg-white/5 p-6 transition hover:border-purple-400/40"
+            className="flex flex-col justify-between rounded-2xl border border-[#d4a437]/30 bg-white/5 p-6 transition hover:border-[#d4a437]/30"
           >
             <div>
-              <div className="flex items-center gap-3 text-xs text-purple-300">
+              <div className="flex items-center gap-3 text-xs text-[#d4a437]">
                 <span>{post.categoria}</span>
                 <span>·</span>
                 <span>{post.lecturaMin} min de lectura</span>
@@ -42,7 +42,7 @@ export default function BlogHubPage() {
               </div>
               <Link
                 href={`/blog/${post.slug}`}
-                className="mt-3 block text-xl font-semibold leading-snug text-white hover:text-purple-200"
+                className="mt-3 block text-xl font-semibold leading-snug text-white hover:text-[#f0d27a]"
               >
                 {post.titulo}
               </Link>
@@ -53,7 +53,7 @@ export default function BlogHubPage() {
             <div className="mt-6">
               <Link
                 href={`/blog/${post.slug}`}
-                className="inline-flex items-center text-sm font-semibold text-purple-300 hover:text-white"
+                className="inline-flex items-center text-sm font-semibold text-[#d4a437] hover:text-white"
               >
                 Leer guía completa →
               </Link>

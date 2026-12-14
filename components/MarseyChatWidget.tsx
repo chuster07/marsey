@@ -72,11 +72,11 @@ export default function MarseyChatWidget() {
   return (
     <div className="fixed bottom-5 right-5 z-50 font-sans">
       {open ? (
-        <div className="flex h-[460px] w-[340px] max-w-[92vw] flex-col overflow-hidden rounded-2xl border border-purple-300/25 bg-[#120d1d] text-white shadow-2xl">
-          <div className="flex items-center justify-between border-b border-purple-200/15 bg-[#1b1230] px-4 py-3">
+        <div className="flex h-[460px] w-[340px] max-w-[92vw] flex-col overflow-hidden rounded-2xl border border-[#d4a437]/30 bg-[#111111] text-white shadow-2xl">
+          <div className="flex items-center justify-between border-b border-[#d4a437]/30 bg-[#181510] px-4 py-3">
             <div>
               <div className="text-sm font-semibold">Asesora Marsey SEYTÚ</div>
-              <div className="text-[11px] text-purple-300">Catálogo oficial · 82 productos</div>
+              <div className="text-[11px] text-[#d4a437]">Catálogo oficial · 82 productos</div>
             </div>
             <button
               type="button"
@@ -93,7 +93,7 @@ export default function MarseyChatWidget() {
                 key={i}
                 className={`rounded-xl p-3 leading-relaxed ${
                   m.role === "user"
-                    ? "ml-8 bg-[#7b3fc4] text-white"
+                    ? "ml-8 bg-[#c99628] text-white"
                     : "mr-4 bg-white/10 text-white/90"
                 }`}
               >
@@ -103,11 +103,11 @@ export default function MarseyChatWidget() {
                     {m.productos.map((prod) => (
                       <div
                         key={prod.id}
-                        className="rounded-lg border border-white/10 bg-[#0c0912] p-2"
+                        className="rounded-lg border border-white/10 bg-[#090909] p-2"
                       >
                         <Link
                           href={`/productos/${prod.id}`}
-                          className="font-semibold text-purple-200 hover:underline"
+                          className="font-semibold text-[#f0d27a] hover:underline"
                         >
                           {prod.nombre}
                         </Link>
@@ -140,7 +140,7 @@ export default function MarseyChatWidget() {
                 key={q}
                 type="button"
                 onClick={() => sendQuery(q)}
-                className="rounded-full border border-purple-300/25 px-2.5 py-1 text-[11px] text-purple-200 hover:bg-purple-500/20"
+                className="rounded-full border border-[#d4a437]/30 px-2.5 py-1 text-[11px] text-[#f0d27a] hover:bg-[#d4a437]/15"
               >
                 {q}
               </button>
@@ -159,11 +159,11 @@ export default function MarseyChatWidget() {
               value={input}
               onChange={(e) => setInput(e.target.value)}
               placeholder="Escribe qué buscas..."
-              className="flex-1 rounded-full border border-purple-200/20 bg-[#0c0912] px-3 py-1.5 text-xs text-white outline-none focus:border-purple-400"
+              className="flex-1 rounded-full border border-[#d4a437]/30 bg-[#090909] px-3 py-1.5 text-xs text-white outline-none focus:border-[#d4a437]"
             />
             <button
               type="submit"
-              className="rounded-full bg-[#7b3fc4] px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-[#9354e0]"
+              className="rounded-full bg-[#c99628] px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-[#e2b84c]"
             >
               Enviar
             </button>
@@ -173,7 +173,7 @@ export default function MarseyChatWidget() {
         <button
           type="button"
           onClick={() => setOpen(true)}
-          className="flex items-center gap-2 rounded-full bg-[#7b3fc4] px-4 py-3 text-xs font-semibold text-white shadow-lg shadow-purple-900/50 transition hover:bg-[#9354e0]"
+          className="flex items-center gap-2 rounded-full bg-[#c99628] px-4 py-3 text-xs font-semibold text-white shadow-lg shadow-black/60 transition hover:bg-[#e2b84c]"
         >
           <span>Asesora SEYTÚ 24/7</span>
         </button>

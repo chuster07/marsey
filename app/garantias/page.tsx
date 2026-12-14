@@ -22,7 +22,7 @@ export default function GarantiasPage() {
           oficiales de <strong>SEYTÚ / OMNILIFE</strong>, sellados de fábrica y
           con respaldo de calidad.
         </p>
-        <ul className="space-y-3 rounded-2xl border border-purple-200/15 bg-white/5 p-6 text-sm leading-relaxed text-white/80">
+        <ul className="space-y-3 rounded-2xl border border-[#d4a437]/30 bg-white/5 p-6 text-sm leading-relaxed text-white/80">
           <li>• Fórmulas hipoalergénicas, libres de parabenos y no probadas en animales.</li>
           <li>• Precios oficiales actualizados en colones costarricenses (₡).</li>
           <li>• Asesoría antes y después de tu compra para elegir tonos y rutinas.</li>

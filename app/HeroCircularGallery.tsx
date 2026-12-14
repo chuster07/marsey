@@ -134,7 +134,7 @@ const HeroCircularGallery = forwardRef<HeroCircularGalleryHandle>(
             <CircularGallery
               items={GALLERY_ITEMS}
               bend={isMobile ? 2 : 3}
-              textColor="#f8e8ff"
+              textColor="#f7f3eb"
               borderRadius={0.03}
               scrollEase={0.06}
               dpr={isMobile ? DPR_MOBILE : DPR_DESKTOP}

@@ -52,8 +52,8 @@ export default async function CategoriaPage({
             href={`/categorias/${c.slug}`}
             className={`rounded-full px-4 py-1.5 text-xs font-medium transition ${
               c.slug === cat.slug
-                ? "bg-[#7b3fc4] text-white"
-                : "border border-purple-200/20 text-purple-100 hover:bg-white/10"
+                ? "bg-[#c99628] text-white"
+                : "border border-[#d4a437]/30 text-[#f7f3eb] hover:bg-white/10"
             }`}
           >
             {c.nombre}
@@ -72,7 +72,7 @@ export default async function CategoriaPage({
         {productos.map((prod) => (
           <article
             key={prod.id}
-            className="flex flex-col justify-between rounded-2xl border border-purple-200/15 bg-white/5 p-5"
+            className="flex flex-col justify-between rounded-2xl border border-[#d4a437]/30 bg-white/5 p-5"
           >
             <div>
               <Link
@@ -87,7 +87,7 @@ export default async function CategoriaPage({
               </Link>
               <Link
                 href={`/productos/${prod.id}`}
-                className="mt-4 block text-lg font-semibold text-white hover:text-purple-200"
+                className="mt-4 block text-lg font-semibold text-white hover:text-[#f0d27a]"
               >
                 {prod.nombre}
               </Link>
@@ -103,7 +103,7 @@ export default async function CategoriaPage({
               <div className="flex gap-2">
                 <Link
                   href={`/productos/${prod.id}`}
-                  className="rounded-full border border-purple-200/25 px-3 py-1.5 text-xs text-purple-100 hover:bg-white/10"
+                  className="rounded-full border border-[#d4a437]/30 px-3 py-1.5 text-xs text-[#f7f3eb] hover:bg-white/10"
                 >
                   Ver ficha
                 </Link>
@@ -113,7 +113,7 @@ export default async function CategoriaPage({
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="rounded-full bg-[#7b3fc4] px-3 py-1.5 text-xs font-semibold text-white hover:bg-[#9354e0]"
+                  className="rounded-full bg-[#c99628] px-3 py-1.5 text-xs font-semibold text-white hover:bg-[#e2b84c]"
                 >
                   Pedir
                 </a>

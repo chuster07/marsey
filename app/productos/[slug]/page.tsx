@@ -109,7 +109,7 @@ export default async function ProductoPage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      <nav className="mb-6 flex flex-wrap items-center gap-2 text-xs text-purple-200/70">
+      <nav className="mb-6 flex flex-wrap items-center gap-2 text-xs text-[#e8d5a3]/70">
         <Link href="/" className="hover:text-white">
           Inicio
         </Link>
@@ -122,7 +122,7 @@ export default async function ProductoPage({
       </nav>
 
       <div className="grid gap-10 md:grid-cols-2 md:items-start">
-        <div className="overflow-hidden rounded-2xl border border-purple-200/15 bg-white/5 p-6">
+        <div className="overflow-hidden rounded-2xl border border-[#d4a437]/30 bg-white/5 p-6">
           <img
             src={imgPath}
             alt={prod.nombre}
@@ -131,7 +131,7 @@ export default async function ProductoPage({
         </div>
 
         <div className="space-y-5">
-          <div className="inline-flex items-center gap-2 rounded-full border border-purple-400/30 bg-purple-500/15 px-3 py-1 text-xs font-medium text-purple-200">
+          <div className="inline-flex items-center gap-2 rounded-full border border-[#d4a437]/30 bg-[#d4a437]/15 px-3 py-1 text-xs font-medium text-[#f0d27a]">
             <span>{prod.categoria}</span>
             {prod.badge ? <span>· {prod.badge}</span> : null}
           </div>
@@ -148,7 +148,7 @@ export default async function ProductoPage({
             {prod.descripcion}
           </p>
 
-          <ul className="space-y-2 rounded-xl border border-purple-200/15 bg-white/5 p-4 text-sm text-white/80">
+          <ul className="space-y-2 rounded-xl border border-[#d4a437]/30 bg-white/5 p-4 text-sm text-white/80">
             <li>• Marca oficial: SEYTÚ Cosmética (hipoalergénica, libre de parabenos).</li>
             {prod.zona ? <li>• Zona recomendada: {prod.zona}.</li> : null}
             <li>• Envíos a todo Costa Rica y retiro coordinado en CEDIS.</li>
@@ -159,13 +159,13 @@ export default async function ProductoPage({
               href={waHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded-full bg-[#7b3fc4] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#9354e0]"
+              className="rounded-full bg-[#c99628] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#e2b84c]"
             >
               Pedir por WhatsApp
             </a>
             <Link
               href={`/categorias/${catSlug}`}
-              className="rounded-full border border-purple-200/25 px-6 py-3 text-sm font-medium text-purple-100 transition hover:bg-white/10"
+              className="rounded-full border border-[#d4a437]/30 px-6 py-3 text-sm font-medium text-[#f7f3eb] transition hover:bg-white/10"
             >
               Ver más de {prod.categoria}
             </Link>
@@ -183,7 +183,7 @@ export default async function ProductoPage({
               <Link
                 key={item.id}
                 href={`/productos/${item.id}`}
-                className="group rounded-2xl border border-purple-200/15 bg-white/5 p-4 transition hover:border-purple-400/50"
+                className="group rounded-2xl border border-[#d4a437]/30 bg-white/5 p-4 transition hover:border-[#d4a437]/30"
               >
                 <div className="mb-3 aspect-square overflow-hidden rounded-xl bg-white/95 p-3">
                   <img

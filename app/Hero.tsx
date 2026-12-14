@@ -140,19 +140,19 @@ export default function Hero() {
             className="relative h-full w-full overflow-hidden"
             style={{
               background:
-                "radial-gradient(65% 40% at 50% 18%, rgba(168, 108, 240, 0.34) 0%, rgba(28, 17, 48, 0.92) 52%, #0c0912 100%), linear-gradient(180deg, #1b1130 0%, #120b21 48%, #0c0912 100%)",
+                "radial-gradient(65% 42% at 50% 20%, rgba(212, 164, 55, 0.22) 0%, rgba(16, 14, 11, 0.94) 55%, #090909 100%), linear-gradient(180deg, #12100c 0%, #0a0a0a 52%, #090909 100%)",
             }}
           >
-            {/* Una sola modelo protagonista visible por la ventana, con desvanecimiento suave sin cortes */}
-            <div className="hero-window-portrait sticky top-0 h-[100svh] w-full overflow-hidden">
+            {/* Una sola modelo protagonista encuadrada completa (ojos verdes + labios rojos) dentro del arco dorado */}
+            <div className="hero-window-portrait sticky top-0 flex h-[100svh] w-full items-center justify-center overflow-hidden bg-[#090909]">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/images/models/glam-04.webp"
                 alt="Modelo Editorial Marsey SEYTÚ"
-                className="h-full w-full object-cover object-[50%_22%]"
+                className="h-[76svh] w-auto max-w-none object-contain"
               />
-              <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_42%,transparent_30%,rgba(12,9,18,0.68)_100%)]" />
-              <div className="pointer-events-none absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-[#0c0912] to-transparent" />
+              <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_48%,transparent_28%,rgba(9,9,9,0.72)_100%)]" />
+              <div className="pointer-events-none absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#090909] to-transparent" />
             </div>
           </div>
         </div>
@@ -160,7 +160,7 @@ export default function Hero() {
         <HeroCircularGallery ref={galleryRef} />
 
         <div className="hero-copy">
-          <h1 className="bg-gradient-to-r from-[#f6e7ff] via-[#e2c2ff] to-[#f4d47c] bg-clip-text text-transparent drop-shadow-[0_6px_28px_rgba(12,9,18,0.85)]">
+          <h1 className="bg-gradient-to-r from-[#f7f3eb] via-[#f0d27a] to-[#d4a437] bg-clip-text text-transparent drop-shadow-[0_6px_28px_rgba(0,0,0,0.9)]">
             Tu piel no pide exceso, sino precisión botánica. Fórmulas
             hipoalergénicas SEYTÚ creadas para nuestro clima, donde la
             luminosidad permanece intacta todo el día.
@@ -178,12 +178,12 @@ export default function Hero() {
               <mask id="marsey-salon-arch">
                 <rect width="1440" height="900" fill="white" />
                 <rect
-                  x="500"
-                  y="110"
-                  width="440"
-                  height="680"
-                  rx="220"
-                  ry="220"
+                  x="480"
+                  y="95"
+                  width="480"
+                  height="710"
+                  rx="240"
+                  ry="240"
                   fill="black"
                 />
               </mask>
@@ -191,29 +191,29 @@ export default function Hero() {
             <rect
               width="1440"
               height="900"
-              fill="#0c0912"
+              fill="#090909"
               mask="url(#marsey-salon-arch)"
             />
             <rect
-              x="500"
-              y="110"
-              width="440"
-              height="680"
-              rx="220"
-              ry="220"
+              x="480"
+              y="95"
+              width="480"
+              height="710"
+              rx="240"
+              ry="240"
               fill="none"
-              stroke="rgba(212, 164, 55, 0.55)"
+              stroke="rgba(212, 164, 55, 0.75)"
               strokeWidth="2.5"
             />
             <rect
-              x="488"
-              y="98"
-              width="464"
-              height="704"
-              rx="232"
-              ry="232"
+              x="468"
+              y="83"
+              width="504"
+              height="734"
+              rx="252"
+              ry="252"
               fill="none"
-              stroke="rgba(201, 174, 245, 0.25)"
+              stroke="rgba(247, 243, 235, 0.22)"
               strokeWidth="1"
             />
           </svg>

@@ -27,8 +27,8 @@ export default function ContactoPage() {
         <ContactoForm />
 
         <div className="grid gap-4 sm:grid-cols-2 text-sm text-white/80">
-          <div className="rounded-2xl border border-purple-200/15 bg-white/5 p-5">
-            <div className="font-semibold text-purple-200">WhatsApp Directo</div>
+          <div className="rounded-2xl border border-[#d4a437]/30 bg-white/5 p-5">
+            <div className="font-semibold text-[#f0d27a]">WhatsApp Directo</div>
             <a
               href={buildWhatsAppUrl("Hola Marsey, necesito asesoría SEYTÚ.")}
               target="_blank"
@@ -38,8 +38,8 @@ export default function ContactoPage() {
               +506 7216-1394
             </a>
           </div>
-          <div className="rounded-2xl border border-purple-200/15 bg-white/5 p-5">
-            <div className="font-semibold text-purple-200">Correo</div>
+          <div className="rounded-2xl border border-[#d4a437]/30 bg-white/5 p-5">
+            <div className="font-semibold text-[#f0d27a]">Correo</div>
             <a href={`mailto:${CONTACT_EMAIL}`} className="mt-1 block text-white underline">
               {CONTACT_EMAIL}
             </a>

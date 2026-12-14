@@ -16,7 +16,7 @@ export default function PrivacidadPage() {
         <h1 className="text-3xl font-semibold leading-tight text-white md:text-4xl">
           Política de Privacidad y Cookies
         </h1>
-        <p className="text-sm text-purple-300">Última actualización: diciembre 2026</p>
+        <p className="text-sm text-[#d4a437]">Última actualización: diciembre 2026</p>
 
         <p className="text-base leading-relaxed text-white/80">
           En <strong>Marsey Costa Rica</strong> respetamos tu privacidad. Este sitio
@@ -26,7 +26,7 @@ export default function PrivacidadPage() {
           SEYTÚ.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-purple-200">
+        <h2 className="pt-2 text-xl font-semibold text-[#f0d27a]">
           Analítica y Cookies de Terceros
         </h2>
         <p className="text-base leading-relaxed text-white/80">
@@ -40,20 +40,20 @@ export default function PrivacidadPage() {
             href="https://adssettings.google.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-purple-300 underline"
+            className="text-[#d4a437] underline"
           >
             adssettings.google.com
           </a>
           .
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-purple-200">
+        <h2 className="pt-2 text-xl font-semibold text-[#f0d27a]">
           Derechos y Contacto
         </h2>
         <p className="text-base leading-relaxed text-white/80">
           Para solicitar actualización o eliminación de tus datos de contacto,
           escríbenos a{" "}
-          <a href={`mailto:${CONTACT_EMAIL}`} className="text-purple-300 underline">
+          <a href={`mailto:${CONTACT_EMAIL}`} className="text-[#d4a437] underline">
             {CONTACT_EMAIL}
           </a>
           .

@@ -6,8 +6,8 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const PLANE_BG = "#e8dff7";
-const FOOTER_BG = "#0c0912";
+const PLANE_BG = "#f5efe2";
+const FOOTER_BG = "#090909";
 
 export default function GlobalFooter() {
   const sectionRef = useRef<HTMLElement | null>(null);
@@ -49,27 +49,27 @@ export default function GlobalFooter() {
     <section
       ref={sectionRef}
       id="global"
-      className="relative min-h-[100svh] w-full overflow-hidden bg-[#0c0912] text-white"
+      className="relative min-h-[100svh] w-full overflow-hidden bg-[#090909] text-white"
     >
       {/* vignette + soft orchid gradients */}
       <div className="pointer-events-none absolute inset-0">
-        <div className="absolute inset-0 [background:radial-gradient(55%_60%_at_50%_30%,rgba(155,93,229,0.22)_0%,rgba(12,9,18,0)_58%),radial-gradient(70%_70%_at_50%_80%,rgba(12,9,18,0)_0%,rgba(12,9,18,0.94)_72%)]" />
-        <div className="absolute inset-0 opacity-60 [background:radial-gradient(70%_40%_at_50%_45%,rgba(212,164,55,0.10)_0%,rgba(12,9,18,0)_60%)]" />
+        <div className="absolute inset-0 [background:radial-gradient(55%_60%_at_50%_30%,rgba(212, 164, 55,0.22)_0%,rgba(9, 9, 9,0)_58%),radial-gradient(70%_70%_at_50%_80%,rgba(9, 9, 9,0)_0%,rgba(9, 9, 9,0.94)_72%)]" />
+        <div className="absolute inset-0 opacity-60 [background:radial-gradient(70%_40%_at_50%_45%,rgba(212,164,55,0.10)_0%,rgba(9, 9, 9,0)_60%)]" />
       </div>
 
       {/* huge background word */}
-      <div className="pointer-events-none absolute left-1/2 -translate-x-1/2 select-none whitespace-nowrap font-[600] tracking-tight text-purple-200/10 blur-[0.2px] [font-size:clamp(140px,26vw,420px)] max-md:top-1/2 max-md:-translate-y-[calc(50%-10px)] md:top-14 md:-translate-y-[160px]">
+      <div className="pointer-events-none absolute left-1/2 -translate-x-1/2 select-none whitespace-nowrap font-[600] tracking-tight text-[#d4a437]/12 blur-[0.2px] [font-size:clamp(140px,26vw,420px)] max-md:top-1/2 max-md:-translate-y-[calc(50%-10px)] md:top-14 md:-translate-y-[160px]">
         Marsey
       </div>
 
       {/* Blur halo orquídea */}
       <div className="pointer-events-none absolute inset-0 z-0 flex items-center justify-center">
-        <div className="mx-auto aspect-square w-[min(94vh,1020px)] translate-y-[-280px] rounded-full bg-purple-500/15 blur-3xl" />
+        <div className="mx-auto aspect-square w-[min(94vh,1020px)] translate-y-[-280px] rounded-full bg-[#d4a437]/15 blur-3xl" />
       </div>
 
       {/* Galería circular de varios rostros de modelos SEYTÚ (reemplaza el globo terráqueo) */}
       <div className="pointer-events-none absolute left-1/2 top-1/2 z-[11] flex -translate-x-1/2 -translate-y-1/2 translate-y-[-140px] items-center justify-center gap-4 sm:gap-7">
-        <div className="hidden aspect-square w-[min(22vw,190px)] overflow-hidden rounded-full border border-purple-300/40 shadow-[0_0_50px_rgba(155,93,229,0.35)] sm:block">
+        <div className="hidden aspect-square w-[min(22vw,190px)] overflow-hidden rounded-full border border-[#d4a437]/30 shadow-[0_0_50px_rgba(212, 164, 55,0.35)] sm:block">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/images/models/model-elena.webp"
@@ -77,16 +77,16 @@ export default function GlobalFooter() {
             className="h-full w-full object-cover object-top"
           />
         </div>
-        <div className="relative aspect-square w-[min(52vw,310px)] overflow-hidden rounded-full border-2 border-[#d4a437]/65 shadow-[0_0_90px_rgba(155,93,229,0.5)]">
+        <div className="relative aspect-square w-[min(52vw,310px)] overflow-hidden rounded-full border-2 border-[#d4a437]/65 shadow-[0_0_90px_rgba(212, 164, 55,0.5)]">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/images/models/model-lucia.webp"
             alt="Rostro editorial Marsey SEYTÚ"
             className="h-full w-full object-cover object-top"
           />
-          <div className="absolute inset-0 rounded-full bg-gradient-to-t from-[#0c0912]/65 via-transparent to-purple-500/15" />
+          <div className="absolute inset-0 rounded-full bg-gradient-to-t from-[#090909]/65 via-transparent to-[#d4a437]/10" />
         </div>
-        <div className="hidden aspect-square w-[min(22vw,190px)] overflow-hidden rounded-full border border-purple-300/40 shadow-[0_0_50px_rgba(155,93,229,0.35)] sm:block">
+        <div className="hidden aspect-square w-[min(22vw,190px)] overflow-hidden rounded-full border border-[#d4a437]/30 shadow-[0_0_50px_rgba(212, 164, 55,0.35)] sm:block">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/images/models/model-valeria.webp"
@@ -98,7 +98,7 @@ export default function GlobalFooter() {
 
       {/* Foreground content */}
       <div className="pointer-events-none relative z-10 mx-auto flex w-full max-w-[1400px] flex-col px-8">
-        <div className="pointer-events-auto border-b border-purple-200/10 pb-6 pt-6">
+        <div className="pointer-events-auto border-b border-[#d4a437]/30 pb-6 pt-6">
           <div className="flex flex-col gap-4 text-xs text-white/60 md:flex-row md:items-center md:justify-between">
             <div>©2026 MARSEY COSTA RICA. COSMÉTICA BOTÁNICA SEYTÚ.</div>
             <div className="flex flex-wrap gap-6">
@@ -152,7 +152,7 @@ export default function GlobalFooter() {
           </nav>
           <div className="text-right text-sm text-white/80">
             <div className="font-medium text-white">Marsey</div>
-            <div className="mt-1 text-purple-200/80">
+            <div className="mt-1 text-[#e8d5a3]/80">
               Cosmética Botánica SEYTÚ
             </div>
             <a className="hover:text-white" href="#start">
@@ -177,8 +177,8 @@ export default function GlobalFooter() {
               <div>San José · GAM · Todo Costa Rica</div>
             </div>
             <div className="mt-7 flex items-center gap-3 lg:justify-end">
-              <span className="h-px w-10 bg-purple-300/40" />
-              <span className="text-purple-200/70">—</span>
+              <span className="h-px w-10 bg-[#d4a437]/15" />
+              <span className="text-[#e8d5a3]/70">—</span>
             </div>
           </div>
         </div>

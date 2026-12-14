@@ -37,10 +37,10 @@ export default function ContactoForm() {
   return (
     <form
       onSubmit={handleSubmit}
-      className="space-y-4 rounded-2xl border border-purple-200/15 bg-white/5 p-6"
+      className="space-y-4 rounded-2xl border border-[#d4a437]/30 bg-white/5 p-6"
     >
       <div>
-        <label className="mb-1 block text-xs font-medium text-purple-200">
+        <label className="mb-1 block text-xs font-medium text-[#f0d27a]">
           Nombre completo
         </label>
         <input
@@ -49,13 +49,13 @@ export default function ContactoForm() {
           value={nombre}
           onChange={(e) => setNombre(e.target.value)}
           placeholder="Ej. María José"
-          className="w-full rounded-xl border border-purple-200/20 bg-[#0c0912] px-4 py-2.5 text-sm text-white outline-none focus:border-purple-400"
+          className="w-full rounded-xl border border-[#d4a437]/30 bg-[#090909] px-4 py-2.5 text-sm text-white outline-none focus:border-[#d4a437]"
         />
       </div>
 
       <div className="grid gap-4 sm:grid-cols-2">
         <div>
-          <label className="mb-1 block text-xs font-medium text-purple-200">
+          <label className="mb-1 block text-xs font-medium text-[#f0d27a]">
             WhatsApp / Teléfono
           </label>
           <input
@@ -64,11 +64,11 @@ export default function ContactoForm() {
             value={telefono}
             onChange={(e) => setTelefono(e.target.value)}
             placeholder="Ej. 8888-8888"
-            className="w-full rounded-xl border border-purple-200/20 bg-[#0c0912] px-4 py-2.5 text-sm text-white outline-none focus:border-purple-400"
+            className="w-full rounded-xl border border-[#d4a437]/30 bg-[#090909] px-4 py-2.5 text-sm text-white outline-none focus:border-[#d4a437]"
           />
         </div>
         <div>
-          <label className="mb-1 block text-xs font-medium text-purple-200">
+          <label className="mb-1 block text-xs font-medium text-[#f0d27a]">
             Correo electrónico (opcional)
           </label>
           <input
@@ -76,13 +76,13 @@ export default function ContactoForm() {
             value={correo}
             onChange={(e) => setCorreo(e.target.value)}
             placeholder="tu@correo.com"
-            className="w-full rounded-xl border border-purple-200/20 bg-[#0c0912] px-4 py-2.5 text-sm text-white outline-none focus:border-purple-400"
+            className="w-full rounded-xl border border-[#d4a437]/30 bg-[#090909] px-4 py-2.5 text-sm text-white outline-none focus:border-[#d4a437]"
           />
         </div>
       </div>
 
       <div>
-        <label className="mb-1 block text-xs font-medium text-purple-200">
+        <label className="mb-1 block text-xs font-medium text-[#f0d27a]">
           ¿Qué productos o asesoría buscas?
         </label>
         <textarea
@@ -91,7 +91,7 @@ export default function ContactoForm() {
           value={mensaje}
           onChange={(e) => setMensaje(e.target.value)}
           placeholder="Cuéntanos tu tipo de piel, tono o productos SEYTÚ de interés..."
-          className="w-full rounded-xl border border-purple-200/20 bg-[#0c0912] px-4 py-2.5 text-sm text-white outline-none focus:border-purple-400"
+          className="w-full rounded-xl border border-[#d4a437]/30 bg-[#090909] px-4 py-2.5 text-sm text-white outline-none focus:border-[#d4a437]"
         />
       </div>
 
@@ -99,7 +99,7 @@ export default function ContactoForm() {
         <button
           type="submit"
           disabled={estado === "sending"}
-          className="rounded-full bg-[#7b3fc4] px-6 py-2.5 text-sm font-semibold text-white transition hover:bg-[#9354e0] disabled:opacity-50"
+          className="rounded-full bg-[#c99628] px-6 py-2.5 text-sm font-semibold text-white transition hover:bg-[#e2b84c] disabled:opacity-50"
         >
           {estado === "sending" ? "Enviando..." : "Enviar consulta"}
         </button>
@@ -110,7 +110,7 @@ export default function ContactoForm() {
           )}
           target="_blank"
           rel="noopener noreferrer"
-          className="rounded-full border border-purple-200/25 px-5 py-2.5 text-sm text-purple-100 hover:bg-white/10"
+          className="rounded-full border border-[#d4a437]/30 px-5 py-2.5 text-sm text-[#f7f3eb] hover:bg-white/10"
         >
           Abrir en WhatsApp
         </a>

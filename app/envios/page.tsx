@@ -23,8 +23,8 @@ export default function EnviosPage() {
         </p>
 
         <div className="grid gap-4 sm:grid-cols-2">
-          <div className="rounded-2xl border border-purple-200/15 bg-white/5 p-5">
-            <h2 className="text-lg font-semibold text-purple-200">
+          <div className="rounded-2xl border border-[#d4a437]/30 bg-white/5 p-5">
+            <h2 className="text-lg font-semibold text-[#f0d27a]">
               Gran Área Metropolitana (GAM)
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-white/75">
@@ -32,8 +32,8 @@ export default function EnviosPage() {
               Alajuela, Heredia y Cartago.
             </p>
           </div>
-          <div className="rounded-2xl border border-purple-200/15 bg-white/5 p-5">
-            <h2 className="text-lg font-semibold text-purple-200">
+          <div className="rounded-2xl border border-[#d4a437]/30 bg-white/5 p-5">
+            <h2 className="text-lg font-semibold text-[#f0d27a]">
               Todo el país y CEDIS
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-white/75">
@@ -49,7 +49,7 @@ export default function EnviosPage() {
           )}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-block rounded-full bg-[#7b3fc4] px-6 py-3 text-sm font-semibold text-white hover:bg-[#9354e0]"
+          className="inline-block rounded-full bg-[#c99628] px-6 py-3 text-sm font-semibold text-white hover:bg-[#e2b84c]"
         >
           Coordinar envío por WhatsApp
         </a>

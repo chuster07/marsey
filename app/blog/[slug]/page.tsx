@@ -64,7 +64,7 @@ export default async function BlogArticlePage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      <nav className="mb-6 flex items-center gap-2 text-xs text-purple-200/70">
+      <nav className="mb-6 flex items-center gap-2 text-xs text-[#e8d5a3]/70">
         <Link href="/" className="hover:text-white">
           Inicio
         </Link>
@@ -77,7 +77,7 @@ export default async function BlogArticlePage({
       </nav>
 
       <article className="mx-auto max-w-3xl">
-        <div className="text-xs font-semibold uppercase tracking-widest text-purple-300">
+        <div className="text-xs font-semibold uppercase tracking-widest text-[#d4a437]">
           {post.categoria} · {post.fecha} · {post.lecturaMin} min
         </div>
         <h1 className="mt-3 text-3xl font-semibold leading-tight text-white md:text-4xl">
@@ -90,7 +90,7 @@ export default async function BlogArticlePage({
         <div className="mt-8 space-y-8 border-t border-white/10 pt-8">
           {post.contenido.map((bloque) => (
             <div key={bloque.subtitulo}>
-              <h2 className="text-xl font-semibold text-purple-200">
+              <h2 className="text-xl font-semibold text-[#f0d27a]">
                 {bloque.subtitulo}
               </h2>
               <p className="mt-2 text-base leading-relaxed text-white/80">
@@ -100,7 +100,7 @@ export default async function BlogArticlePage({
           ))}
         </div>
 
-        <div className="mt-10 rounded-2xl border border-purple-400/30 bg-purple-500/10 p-6">
+        <div className="mt-10 rounded-2xl border border-[#d4a437]/30 bg-[#d4a437]/15 p-6">
           <h2 className="text-lg font-semibold text-white">
             ¿Quieres recomendación personalizada para tu piel?
           </h2>
@@ -114,7 +114,7 @@ export default async function BlogArticlePage({
             )}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-4 inline-block rounded-full bg-[#7b3fc4] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#9354e0]"
+            className="mt-4 inline-block rounded-full bg-[#c99628] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#e2b84c]"
           >
             Consultar por WhatsApp
           </a>
@@ -131,7 +131,7 @@ export default async function BlogArticlePage({
               <Link
                 key={prod.id}
                 href={`/productos/${prod.id}`}
-                className="rounded-2xl border border-purple-200/15 bg-white/5 p-4 transition hover:border-purple-400/50"
+                className="rounded-2xl border border-[#d4a437]/30 bg-white/5 p-4 transition hover:border-[#d4a437]/30"
               >
                 <div className="mb-3 aspect-square overflow-hidden rounded-xl bg-white/95 p-3">
                   <img

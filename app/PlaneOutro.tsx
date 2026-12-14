@@ -204,26 +204,26 @@ export default function PlaneOutro() {
       ref={sectionRef}
       className="plane-section relative z-10"
       style={{
-        boxShadow: "0 160px 140px -80px rgba(12,9,18,0.95)",
+        boxShadow: "0 160px 140px -80px rgba(9, 9, 9,0.95)",
         perspective: "1400px",
       }}
     >
       <div className="plane-wrapper">
         <div
           ref={bgFadeRef}
-          className="pointer-events-none absolute inset-0 z-[1] bg-[#0c0912] opacity-0"
+          className="pointer-events-none absolute inset-0 z-[1] bg-[#090909] opacity-0"
           aria-hidden
         />
 
         <div className="left-text" ref={leftTextRef}>
-          <h2 className="bg-gradient-to-r from-[#7b3fc4] via-[#b469ff] to-[#d4a437] bg-clip-text text-transparent">
+          <h2 className="bg-gradient-to-r from-[#c99628] via-[#f0d27a] to-[#d4a437] bg-clip-text text-transparent">
             Belleza
           </h2>
           <p>Exhibición botánica SEYTÚ para tu piel</p>
         </div>
 
         <div className="right-text" ref={rightTextRef}>
-          <h2 className="bg-gradient-to-r from-[#d4a437] via-[#b469ff] to-[#7b3fc4] bg-clip-text text-transparent">
+          <h2 className="bg-gradient-to-r from-[#d4a437] via-[#f0d27a] to-[#c99628] bg-clip-text text-transparent">
             Botánica
           </h2>
         </div>
@@ -233,7 +233,7 @@ export default function PlaneOutro() {
           <div className="relative flex items-center justify-center gap-4 md:gap-8">
             <div
               ref={leftCardRef}
-              className="hidden h-[360px] w-[230px] overflow-hidden rounded-[125px] border border-[#d4a437]/45 bg-[#171123] shadow-2xl md:block"
+              className="hidden h-[360px] w-[230px] overflow-hidden rounded-[125px] border border-[#d4a437]/45 bg-[#111111] shadow-2xl md:block"
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
@@ -245,7 +245,7 @@ export default function PlaneOutro() {
 
             <div
               ref={centerCardRef}
-              className="relative h-[470px] w-[305px] overflow-hidden rounded-[160px] border-2 border-[#d4a437]/70 bg-[#171123] shadow-[0_35px_100px_rgba(91,44,142,0.55)] sm:h-[530px] sm:w-[350px]"
+              className="relative h-[470px] w-[305px] overflow-hidden rounded-[160px] border-2 border-[#d4a437]/70 bg-[#111111] shadow-[0_35px_100px_rgba(212, 164, 55,0.55)] sm:h-[530px] sm:w-[350px]"
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
@@ -253,7 +253,7 @@ export default function PlaneOutro() {
                 alt="Modelo Editorial Marsey SEYTÚ"
                 className="h-full w-full object-cover object-top"
               />
-              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0c0912]/90 via-[#0c0912]/35 to-transparent p-6 text-center text-white">
+              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#090909]/90 via-[#090909]/35 to-transparent p-6 text-center text-white">
                 <div className="font-sans text-[11px] uppercase tracking-[0.22em] text-[#d4a437]">
                   Colección Botánica · Costa Rica
                 </div>
@@ -263,7 +263,7 @@ export default function PlaneOutro() {
 
             <div
               ref={rightCardRef}
-              className="hidden h-[360px] w-[230px] overflow-hidden rounded-[125px] border border-[#d4a437]/45 bg-[#171123] shadow-2xl md:block"
+              className="hidden h-[360px] w-[230px] overflow-hidden rounded-[125px] border border-[#d4a437]/45 bg-[#111111] shadow-2xl md:block"
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
