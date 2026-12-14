@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import MarseyAnalytics from "@/components/MarseyAnalytics";
 import MarseyChatWidget from "@/components/MarseyChatWidget";
+import MarseyAnnotator from "@/components/MarseyAnnotator";
 import {
   GSC_VERIFICATION,
   SITE_NAME,
@@ -106,6 +107,7 @@ export default function RootLayout({
         {children}
         <MarseyAnalytics />
         <MarseyChatWidget />
+        <MarseyAnnotator />
       </body>
     </html>
   );

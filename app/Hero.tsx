@@ -160,7 +160,7 @@ export default function Hero() {
         <HeroCircularGallery ref={galleryRef} />
 
         <div className="hero-copy">
-          <h1 className="bg-gradient-to-r from-[#f7f3eb] via-[#f0d27a] to-[#d4a437] bg-clip-text text-transparent drop-shadow-[0_6px_28px_rgba(0,0,0,0.9)]">
+          <h1 className="text-metallic-gold">
             Tu piel no pide exceso, sino precisión botánica. Fórmulas
             hipoalergénicas SEYTÚ creadas para nuestro clima, donde la
             luminosidad permanece intacta todo el día.

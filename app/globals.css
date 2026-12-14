@@ -17,6 +17,65 @@
   --marsey-dark: #090909;
 }
 
+@keyframes marseyMetallicShimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.text-metallic-gold {
+  background: linear-gradient(
+    110deg,
+    #8f671e 0%,
+    #e6c36a 24%,
+    #fff9e0 48%,
+    #d4a437 72%,
+    #7e5814 100%
+  );
+  background-size: 220% auto;
+  animation: marseyMetallicShimmer 5.5s ease-in-out infinite;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 4px 20px rgba(212, 164, 55, 0.4));
+}
+
+.text-metallic-silver {
+  background: linear-gradient(
+    110deg,
+    #7f858e 0%,
+    #e4e8ee 28%,
+    #ffffff 50%,
+    #c6cdd6 74%,
+    #717780 100%
+  );
+  background-size: 220% auto;
+  animation: marseyMetallicShimmer 6.5s ease-in-out infinite;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 4px 20px rgba(255, 255, 255, 0.28));
+}
+
+.editorial-button,
+a[href*="wa.me"],
+a[href^="/productos/"] {
+  transition: transform 0.22s ease, box-shadow 0.28s ease, filter 0.25s ease, border-color 0.25s ease;
+}
+
+.editorial-button:hover,
+a[href*="wa.me"]:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0 26px rgba(240, 210, 122, 0.55), 0 8px 22px rgba(0, 0, 0, 0.55);
+  filter: brightness(1.14);
+}
+
 * {
   margin: 0;
   padding: 0;

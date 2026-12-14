@@ -216,16 +216,12 @@ export default function PlaneOutro() {
         />
 
         <div className="left-text" ref={leftTextRef}>
-          <h2 className="bg-gradient-to-r from-[#c99628] via-[#f0d27a] to-[#d4a437] bg-clip-text text-transparent">
-            Belleza
-          </h2>
+          <h2 className="text-metallic-gold">Belleza</h2>
           <p>Exhibición botánica SEYTÚ para tu piel</p>
         </div>
 
         <div className="right-text" ref={rightTextRef}>
-          <h2 className="bg-gradient-to-r from-[#d4a437] via-[#f0d27a] to-[#c99628] bg-clip-text text-transparent">
-            Botánica
-          </h2>
+          <h2 className="text-metallic-silver">Botánica</h2>
         </div>
 
         {/* Pasarela 3D en scroll con las modelos nuevas SEYTÚ (mismo recorrido vertical que el avión) */}

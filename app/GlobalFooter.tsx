@@ -67,9 +67,9 @@ export default function GlobalFooter() {
         <div className="mx-auto aspect-square w-[min(94vh,1020px)] translate-y-[-280px] rounded-full bg-[#d4a437]/15 blur-3xl" />
       </div>
 
-      {/* Galería circular de varios rostros de modelos SEYTÚ (reemplaza el globo terráqueo) */}
-      <div className="pointer-events-none absolute left-1/2 top-1/2 z-[11] flex -translate-x-1/2 -translate-y-1/2 translate-y-[-140px] items-center justify-center gap-4 sm:gap-7">
-        <div className="hidden aspect-square w-[min(22vw,190px)] overflow-hidden rounded-full border border-[#d4a437]/30 shadow-[0_0_50px_rgba(212, 164, 55,0.35)] sm:block">
+      {/* Galería circular monumental de modelos SEYTÚ (misma escala icónica que el globo) */}
+      <div className="pointer-events-none absolute left-1/2 top-1/2 z-[11] flex -translate-x-1/2 -translate-y-1/2 translate-y-[-120px] items-center justify-center gap-5 sm:gap-8">
+        <div className="hidden aspect-square w-[min(22vw,210px)] overflow-hidden rounded-full border border-[#d4a437]/45 shadow-[0_0_50px_rgba(212,164,55,0.28)] sm:block">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/images/models/model-elena.webp"
@@ -77,7 +77,7 @@ export default function GlobalFooter() {
             className="h-full w-full object-cover object-top"
           />
         </div>
-        <div className="relative aspect-square w-[min(52vw,310px)] overflow-hidden rounded-full border-2 border-[#d4a437]/65 shadow-[0_0_90px_rgba(212, 164, 55,0.5)]">
+        <div className="relative aspect-square w-[min(66vw,440px)] overflow-hidden rounded-full border-2 border-[#d4a437]/80 shadow-[0_0_110px_rgba(212,164,55,0.42)]">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/images/models/model-lucia.webp"
@@ -86,7 +86,7 @@ export default function GlobalFooter() {
           />
           <div className="absolute inset-0 rounded-full bg-gradient-to-t from-[#090909]/65 via-transparent to-[#d4a437]/10" />
         </div>
-        <div className="hidden aspect-square w-[min(22vw,190px)] overflow-hidden rounded-full border border-[#d4a437]/30 shadow-[0_0_50px_rgba(212, 164, 55,0.35)] sm:block">
+        <div className="hidden aspect-square w-[min(22vw,210px)] overflow-hidden rounded-full border border-[#d4a437]/45 shadow-[0_0_50px_rgba(212,164,55,0.28)] sm:block">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/images/models/model-valeria.webp"
