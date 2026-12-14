@@ -130,26 +130,14 @@ export default function Hero() {
         <div className="hero-fade" ref={fadeRef} />
 
         <div className="sky-container">
-          <div className="relative h-full w-full overflow-hidden bg-[#120b1f]">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/images/models/glam-01.webp"
-              alt="Exhibición Editorial Marsey SEYTÚ"
-              className="h-1/3 w-full object-cover object-top"
-            />
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/images/models/glam-04.webp"
-              alt="Modelo SEYTÚ Labios Rojos"
-              className="h-1/3 w-full object-cover object-top"
-            />
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/images/models/glam-02.webp"
-              alt="Belleza Botánica SEYTÚ Costa Rica"
-              className="h-1/3 w-full object-cover object-top"
-            />
-            <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#0c0912]/35 via-transparent to-[#0c0912]/55" />
+          <div
+            className="relative h-full w-full overflow-hidden"
+            style={{
+              background:
+                "radial-gradient(65% 40% at 50% 18%, rgba(168, 108, 240, 0.34) 0%, rgba(28, 17, 48, 0.92) 52%, #0c0912 100%), radial-gradient(60% 35% at 50% 62%, rgba(212, 164, 55, 0.22) 0%, rgba(12, 9, 18, 0) 65%), linear-gradient(180deg, #1b1130 0%, #120b21 48%, #0c0912 100%)",
+            }}
+          >
+            <div className="pointer-events-none absolute inset-0 opacity-45 [background:radial-gradient(45%_22%_at_25%_35%,rgba(201,174,245,0.28)_0%,transparent_70%),radial-gradient(45%_22%_at_75%_72%,rgba(212,164,55,0.22)_0%,transparent_70%)]" />
           </div>
         </div>
 

@@ -8,33 +8,102 @@ gsap.registerPlugin(ScrollTrigger);
 
 export default function PlaneOutro() {
   const sectionRef = useRef<HTMLElement | null>(null);
-  const showcaseRef = useRef<HTMLDivElement | null>(null);
+  const centerCardRef = useRef<HTMLDivElement | null>(null);
+  const leftCardRef = useRef<HTMLDivElement | null>(null);
+  const rightCardRef = useRef<HTMLDivElement | null>(null);
   const leftTextRef = useRef<HTMLDivElement | null>(null);
   const rightTextRef = useRef<HTMLDivElement | null>(null);
   const bgFadeRef = useRef<HTMLDivElement | null>(null);
 
   useLayoutEffect(() => {
-    if (!sectionRef.current || !showcaseRef.current) return;
+    if (!sectionRef.current || !centerCardRef.current) return;
 
     const ctx = gsap.context(() => {
-      gsap.set(showcaseRef.current, { yPercent: 32, scale: 0.9, opacity: 0.85 });
+      gsap.set(centerCardRef.current, {
+        yPercent: 115,
+        scale: 0.74,
+        rotateX: 26,
+        rotateY: -8,
+        transformPerspective: 1200,
+      });
+
+      if (leftCardRef.current) {
+        gsap.set(leftCardRef.current, {
+          yPercent: 135,
+          xPercent: -12,
+          rotateY: 22,
+          rotateZ: -6,
+          scale: 0.75,
+          transformPerspective: 1200,
+        });
+      }
+
+      if (rightCardRef.current) {
+        gsap.set(rightCardRef.current, {
+          yPercent: 145,
+          xPercent: 12,
+          rotateY: -22,
+          rotateZ: 6,
+          scale: 0.75,
+          transformPerspective: 1200,
+        });
+      }
 
       if (leftTextRef.current)
         gsap.set(leftTextRef.current, { y: 80, opacity: 0 });
       if (rightTextRef.current)
         gsap.set(rightTextRef.current, { y: 80, opacity: 0 });
 
-      const toShowcaseY = gsap.quickTo(showcaseRef.current, "yPercent", {
-        duration: 0.7,
+      const toCenterY = gsap.quickTo(centerCardRef.current, "yPercent", {
+        duration: 0.75,
+        ease: "power3.out",
+        overwrite: true,
+      });
+      const toCenterScale = gsap.quickTo(centerCardRef.current, "scale", {
+        duration: 0.75,
+        ease: "power3.out",
+        overwrite: true,
+      });
+      const toCenterRotX = gsap.quickTo(centerCardRef.current, "rotateX", {
+        duration: 0.75,
+        ease: "power3.out",
+        overwrite: true,
+      });
+      const toCenterRotY = gsap.quickTo(centerCardRef.current, "rotateY", {
+        duration: 0.75,
         ease: "power3.out",
         overwrite: true,
       });
 
-      const toShowcaseScale = gsap.quickTo(showcaseRef.current, "scale", {
-        duration: 0.7,
-        ease: "power3.out",
-        overwrite: true,
-      });
+      const toLeftCardY = leftCardRef.current
+        ? gsap.quickTo(leftCardRef.current, "yPercent", {
+            duration: 0.85,
+            ease: "power3.out",
+            overwrite: true,
+          })
+        : null;
+      const toLeftCardRotY = leftCardRef.current
+        ? gsap.quickTo(leftCardRef.current, "rotateY", {
+            duration: 0.85,
+            ease: "power3.out",
+            overwrite: true,
+          })
+        : null;
+
+      const toRightCardY = rightCardRef.current
+        ? gsap.quickTo(rightCardRef.current, "yPercent", {
+            duration: 0.9,
+            ease: "power3.out",
+            overwrite: true,
+          })
+        : null;
+      const toRightCardRotY = rightCardRef.current
+        ? gsap.quickTo(rightCardRef.current, "rotateY", {
+            duration: 0.9,
+            ease: "power3.out",
+            overwrite: true,
+          })
+        : null;
 
       const toLeftY = leftTextRef.current
         ? gsap.quickTo(leftTextRef.current, "y", {
@@ -79,7 +148,7 @@ export default function PlaneOutro() {
       const st = ScrollTrigger.create({
         trigger: sectionRef.current!,
         start: "top top",
-        end: "+=140%",
+        end: "+=180%",
         pin: true,
         pinSpacing: true,
         anticipatePin: 1,
@@ -87,14 +156,25 @@ export default function PlaneOutro() {
         onUpdate: (self) => {
           const p = self.progress;
 
-          toShowcaseY(gsap.utils.interpolate(32, -16, p));
-          toShowcaseScale(gsap.utils.interpolate(0.9, 1.06, p));
+          // Mismo recorrido vertical envolvente en 3D que hacía el avión, ahora con los retratos SEYTÚ
+          toCenterY(gsap.utils.interpolate(115, -105, p));
+          const arcScale = 0.78 + Math.sin(p * Math.PI) * 0.34;
+          toCenterScale(arcScale);
+          toCenterRotX(gsap.utils.interpolate(26, -20, p));
+          toCenterRotY(gsap.utils.interpolate(-10, 10, p));
 
-          const leftP = gsap.utils.clamp(0, 1, (p - 0.08) / 0.22);
+          if (toLeftCardY) toLeftCardY(gsap.utils.interpolate(145, -125, p));
+          if (toLeftCardRotY) toLeftCardRotY(gsap.utils.interpolate(24, 6, p));
+
+          if (toRightCardY) toRightCardY(gsap.utils.interpolate(165, -115, p));
+          if (toRightCardRotY)
+            toRightCardRotY(gsap.utils.interpolate(-24, -6, p));
+
+          const leftP = gsap.utils.clamp(0, 1, (p - 0.08) / 0.2);
           if (toLeftY) toLeftY(gsap.utils.interpolate(80, 0, leftP));
           if (toLeftOpacity) toLeftOpacity(leftP);
 
-          const rightP = gsap.utils.clamp(0, 1, (p - 0.14) / 0.22);
+          const rightP = gsap.utils.clamp(0, 1, (p - 0.12) / 0.2);
           if (toRightY) toRightY(gsap.utils.interpolate(80, 0, rightP));
           if (toRightOpacity) toRightOpacity(rightP);
 
@@ -123,7 +203,10 @@ export default function PlaneOutro() {
     <section
       ref={sectionRef}
       className="plane-section relative z-10"
-      style={{ boxShadow: "0 160px 140px -80px rgba(12,9,18,0.95)" }}
+      style={{
+        boxShadow: "0 160px 140px -80px rgba(12,9,18,0.95)",
+        perspective: "1400px",
+      }}
     >
       <div className="plane-wrapper">
         <div
@@ -145,13 +228,13 @@ export default function PlaneOutro() {
           </h2>
         </div>
 
-        {/* Exhibición Editorial de Modelos SEYTÚ (sin avión 3D) */}
-        <div
-          ref={showcaseRef}
-          className="pointer-events-none relative z-[5] flex h-full w-full items-center justify-center px-6"
-        >
-          <div className="relative flex items-center justify-center gap-4 md:gap-7">
-            <div className="hidden h-[340px] w-[220px] overflow-hidden rounded-[120px] border border-[#d4a437]/40 bg-[#171123] shadow-2xl md:block">
+        {/* Pasarela 3D en scroll con las modelos nuevas SEYTÚ (mismo recorrido vertical que el avión) */}
+        <div className="pointer-events-none relative z-[5] flex h-full w-full items-center justify-center px-6">
+          <div className="relative flex items-center justify-center gap-4 md:gap-8">
+            <div
+              ref={leftCardRef}
+              className="hidden h-[360px] w-[230px] overflow-hidden rounded-[125px] border border-[#d4a437]/45 bg-[#171123] shadow-2xl md:block"
+            >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/images/models/glam-01.webp"
@@ -160,7 +243,10 @@ export default function PlaneOutro() {
               />
             </div>
 
-            <div className="relative h-[460px] w-[300px] overflow-hidden rounded-[160px] border-2 border-[#d4a437]/65 bg-[#171123] shadow-[0_30px_90px_rgba(91,44,142,0.45)] sm:h-[520px] sm:w-[340px]">
+            <div
+              ref={centerCardRef}
+              className="relative h-[470px] w-[305px] overflow-hidden rounded-[160px] border-2 border-[#d4a437]/70 bg-[#171123] shadow-[0_35px_100px_rgba(91,44,142,0.55)] sm:h-[530px] sm:w-[350px]"
+            >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/images/models/glam-04.webp"
@@ -171,13 +257,14 @@ export default function PlaneOutro() {
                 <div className="font-sans text-[11px] uppercase tracking-[0.22em] text-[#d4a437]">
                   Colección Botánica · Costa Rica
                 </div>
-                <div className="mt-1 text-xl font-medium">
-                  Marsey · SEYTÚ
-                </div>
+                <div className="mt-1 text-xl font-medium">Marsey · SEYTÚ</div>
               </div>
             </div>
 
-            <div className="hidden h-[340px] w-[220px] overflow-hidden rounded-[120px] border border-[#d4a437]/40 bg-[#171123] shadow-2xl md:block">
+            <div
+              ref={rightCardRef}
+              className="hidden h-[360px] w-[230px] overflow-hidden rounded-[125px] border border-[#d4a437]/45 bg-[#171123] shadow-2xl md:block"
+            >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/images/models/glam-02.webp"
