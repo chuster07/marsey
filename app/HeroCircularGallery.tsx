@@ -13,22 +13,16 @@ import CircularGallery, {
 } from "@/components/CircularGallery";
 
 const GALLERY_ITEMS = [
-  {
-    image: "/images/editorial/hero-serum-lavanda.webp",
-    text: "Suero Hidratación Profunda",
-  },
-  {
-    image: "/images/editorial/retrato-primer-1.webp",
-    text: "Primer Facial SEYTÚ",
-  },
-  {
-    image: "/images/editorial/modelo-sol-seytu.webp",
-    text: "Crema Facial FPS 20",
-  },
-  {
-    image: "/images/editorial/retrato-primer-2.webp",
-    text: "Maquillaje UP+ Waterproof",
-  },
+  { image: "/images/models/glam-01.webp", text: "Labial Mate Cereza SEYTÚ" },
+  { image: "/images/models/glam-02.webp", text: "Delineador & Mirada Intensa" },
+  { image: "/images/models/glam-03.webp", text: "Maquillaje UP+ Waterproof" },
+  { image: "/images/models/glam-04.webp", text: "Labial Rojo Larga Duración" },
+  { image: "/images/models/glam-05.webp", text: "Primer Facial Acabado Seda" },
+  { image: "/images/models/glam-06.webp", text: "Polvo Compacto 2 en 1" },
+  { image: "/images/models/glam-07.webp", text: "Suero Hidratación Profunda" },
+  { image: "/images/models/glam-08.webp", text: "Rubor & Luminosidad Botánica" },
+  { image: "/images/models/glam-09.webp", text: "Sombras de Alta Pigmentación" },
+  { image: "/images/models/glam-10.webp", text: "Colección Glam SEYTÚ" },
 ];
 
 const ENTER_START = 0.3;

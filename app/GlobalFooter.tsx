@@ -72,7 +72,7 @@ export default function GlobalFooter() {
         <div className="hidden aspect-square w-[min(22vw,190px)] overflow-hidden rounded-full border border-purple-300/40 shadow-[0_0_50px_rgba(155,93,229,0.35)] sm:block">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/images/models/model-seytu-1.webp"
+            src="/images/models/glam-03.webp"
             alt="Modelo SEYTÚ Tónico Hidratante"
             className="h-full w-full object-cover object-top"
           />
@@ -80,7 +80,7 @@ export default function GlobalFooter() {
         <div className="relative aspect-square w-[min(52vw,310px)] overflow-hidden rounded-full border-2 border-[#d4a437]/65 shadow-[0_0_90px_rgba(155,93,229,0.5)]">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/images/editorial/retrato-primer-2.webp"
+            src="/images/models/glam-05.webp"
             alt="Rostro editorial Marsey SEYTÚ"
             className="h-full w-full object-cover object-top"
           />
@@ -89,7 +89,7 @@ export default function GlobalFooter() {
         <div className="hidden aspect-square w-[min(22vw,190px)] overflow-hidden rounded-full border border-purple-300/40 shadow-[0_0_50px_rgba(155,93,229,0.35)] sm:block">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/images/models/model-seytu-4.webp"
+            src="/images/models/glam-08.webp"
             alt="Modelo SEYTÚ OmniPlus Gel"
             className="h-full w-full object-cover object-top"
           />

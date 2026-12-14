@@ -154,7 +154,7 @@ export default function PlaneOutro() {
             <div className="hidden h-[340px] w-[220px] overflow-hidden rounded-[120px] border border-[#d4a437]/40 bg-[#171123] shadow-2xl md:block">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/models/model-seytu-3.webp"
+                src="/images/models/glam-01.webp"
                 alt="Maquillaje Waterproof SEYTÚ"
                 className="h-full w-full object-cover object-top"
               />
@@ -163,7 +163,7 @@ export default function PlaneOutro() {
             <div className="relative h-[460px] w-[300px] overflow-hidden rounded-[160px] border-2 border-[#d4a437]/65 bg-[#171123] shadow-[0_30px_90px_rgba(91,44,142,0.45)] sm:h-[520px] sm:w-[340px]">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/editorial/retrato-primer-1.webp"
+                src="/images/models/glam-04.webp"
                 alt="Modelo Editorial Marsey SEYTÚ"
                 className="h-full w-full object-cover object-top"
               />
@@ -180,7 +180,7 @@ export default function PlaneOutro() {
             <div className="hidden h-[340px] w-[220px] overflow-hidden rounded-[120px] border border-[#d4a437]/40 bg-[#171123] shadow-2xl md:block">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/models/model-seytu-5.webp"
+                src="/images/models/glam-02.webp"
                 alt="Labial Mate SEYTÚ"
                 className="h-full w-full object-cover object-top"
               />

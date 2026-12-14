@@ -133,19 +133,19 @@ export default function Hero() {
           <div className="relative h-full w-full overflow-hidden bg-[#120b1f]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/images/editorial/hero-serum-lavanda.webp"
+              src="/images/models/glam-01.webp"
               alt="Exhibición Editorial Marsey SEYTÚ"
               className="h-1/3 w-full object-cover object-top"
             />
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/images/editorial/retrato-primer-1.webp"
-              alt="Modelo SEYTÚ Primer Facial"
+              src="/images/models/glam-04.webp"
+              alt="Modelo SEYTÚ Labios Rojos"
               className="h-1/3 w-full object-cover object-top"
             />
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/images/editorial/modelo-sol-seytu.webp"
+              src="/images/models/glam-02.webp"
               alt="Belleza Botánica SEYTÚ Costa Rica"
               className="h-1/3 w-full object-cover object-top"
             />
