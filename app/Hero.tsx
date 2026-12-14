@@ -82,7 +82,13 @@ export default function Hero() {
           gsap.set(windowContainer, { scale: windowScale });
           gsap.set(heroHeader, { scale: windowScale, z: ap * 500 });
 
-          gsap.set(skyContainer, { y: -progress * skyMoveDistance });
+          gsap.set(skyContainer, { y: -progress * skyMoveDistance * 0.25 });
+          const portraitEl = skyContainer.querySelector(".hero-window-portrait");
+          if (portraitEl) {
+            const pOpacity = gsap.utils.clamp(0, 1, 1 - (progress - 0.24) / 0.22);
+            const pScale = 1 + progress * 0.14;
+            gsap.set(portraitEl, { opacity: pOpacity, scale: pScale });
+          }
 
           let heroCopyY: number;
           if (progress <= COPY_START) {
@@ -134,10 +140,20 @@ export default function Hero() {
             className="relative h-full w-full overflow-hidden"
             style={{
               background:
-                "radial-gradient(65% 40% at 50% 18%, rgba(168, 108, 240, 0.34) 0%, rgba(28, 17, 48, 0.92) 52%, #0c0912 100%), radial-gradient(60% 35% at 50% 62%, rgba(212, 164, 55, 0.22) 0%, rgba(12, 9, 18, 0) 65%), linear-gradient(180deg, #1b1130 0%, #120b21 48%, #0c0912 100%)",
+                "radial-gradient(65% 40% at 50% 18%, rgba(168, 108, 240, 0.34) 0%, rgba(28, 17, 48, 0.92) 52%, #0c0912 100%), linear-gradient(180deg, #1b1130 0%, #120b21 48%, #0c0912 100%)",
             }}
           >
-            <div className="pointer-events-none absolute inset-0 opacity-45 [background:radial-gradient(45%_22%_at_25%_35%,rgba(201,174,245,0.28)_0%,transparent_70%),radial-gradient(45%_22%_at_75%_72%,rgba(212,164,55,0.22)_0%,transparent_70%)]" />
+            {/* Una sola modelo protagonista visible por la ventana, con desvanecimiento suave sin cortes */}
+            <div className="hero-window-portrait sticky top-0 h-[100svh] w-full overflow-hidden">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/images/models/glam-04.webp"
+                alt="Modelo Editorial Marsey SEYTÚ"
+                className="h-full w-full object-cover object-[50%_22%]"
+              />
+              <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_42%,transparent_30%,rgba(12,9,18,0.68)_100%)]" />
+              <div className="pointer-events-none absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-[#0c0912] to-transparent" />
+            </div>
           </div>
         </div>
 
