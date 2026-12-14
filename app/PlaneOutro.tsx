@@ -1,102 +1,37 @@
 "use client";
 
-import React, {
-  Suspense,
-  useLayoutEffect,
-  useMemo,
-  useRef,
-  useState,
-} from "react";
-import { Canvas } from "@react-three/fiber";
-import { useGLTF } from "@react-three/drei";
+import React, { useLayoutEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import * as THREE from "three";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const BASE_Y = 6.2;
-
-type PlaneModelProps = {
-  planeRef: React.MutableRefObject<THREE.Group | null>;
-  onReady: () => void;
-  isMobile: boolean;
-};
-
-function PlaneModel({ planeRef, onReady, isMobile }: PlaneModelProps) {
-  const { scene } = useGLTF("/models/business-jet.glb");
-
-  const prepared = useMemo(() => {
-    if (!scene) return null;
-
-    const clone = scene.clone(true);
-
-    clone.rotation.set(-Math.PI / 2, 0, Math.PI);
-
-    clone.updateMatrixWorld(true);
-    const box = new THREE.Box3().setFromObject(clone);
-    const size = new THREE.Vector3();
-    box.getSize(size);
-
-    const maxDim = Math.max(size.x, size.y, size.z);
-    const TARGET = 10;
-    const normalizeScale = maxDim > 0 ? TARGET / maxDim : 1;
-
-    const DESKTOP_FACTOR = 0.9;
-    const MOBILE_FACTOR = 0.75;
-
-    clone.scale.setScalar(
-      normalizeScale * (isMobile ? MOBILE_FACTOR : DESKTOP_FACTOR),
-    );
-
-    return clone;
-  }, [scene, isMobile]);
-
-  useLayoutEffect(() => {
-    if (!prepared) return;
-    onReady();
-  }, [prepared, onReady]);
-
-  if (!prepared) return null;
-  return <primitive ref={planeRef} object={prepared} />;
-}
-
 export default function PlaneOutro() {
   const sectionRef = useRef<HTMLElement | null>(null);
-  const planeRef = useRef<THREE.Group | null>(null);
+  const showcaseRef = useRef<HTMLDivElement | null>(null);
   const leftTextRef = useRef<HTMLDivElement | null>(null);
   const rightTextRef = useRef<HTMLDivElement | null>(null);
   const bgFadeRef = useRef<HTMLDivElement | null>(null);
 
-  const [isPlaneReady, setIsPlaneReady] = useState(false);
-
-  const [isMobile, setIsMobile] = useState(false);
   useLayoutEffect(() => {
-    const mq = window.matchMedia("(max-width: 900px)");
-    const update = () => setIsMobile(mq.matches);
-    update();
-    mq.addEventListener?.("change", update);
-    return () => mq.removeEventListener?.("change", update);
-  }, []);
-
-  useLayoutEffect(() => {
-    if (!sectionRef.current) return;
-    if (!isPlaneReady) return;
-    if (!planeRef.current) return;
-
-    const START_OFFSET = -18;
-    const END_OFFSET = 12;
+    if (!sectionRef.current || !showcaseRef.current) return;
 
     const ctx = gsap.context(() => {
-      planeRef.current!.position.y = BASE_Y + START_OFFSET;
+      gsap.set(showcaseRef.current, { yPercent: 32, scale: 0.9, opacity: 0.85 });
 
       if (leftTextRef.current)
         gsap.set(leftTextRef.current, { y: 80, opacity: 0 });
       if (rightTextRef.current)
         gsap.set(rightTextRef.current, { y: 80, opacity: 0 });
 
-      const toPlaneY = gsap.quickTo(planeRef.current!.position, "y", {
-        duration: 0.9,
+      const toShowcaseY = gsap.quickTo(showcaseRef.current, "yPercent", {
+        duration: 0.7,
+        ease: "power3.out",
+        overwrite: true,
+      });
+
+      const toShowcaseScale = gsap.quickTo(showcaseRef.current, "scale", {
+        duration: 0.7,
         ease: "power3.out",
         overwrite: true,
       });
@@ -144,27 +79,22 @@ export default function PlaneOutro() {
       const st = ScrollTrigger.create({
         trigger: sectionRef.current!,
         start: "top top",
-        end: "+=180%",
+        end: "+=140%",
         pin: true,
         pinSpacing: true,
         anticipatePin: 1,
         invalidateOnRefresh: true,
-
         onUpdate: (self) => {
           const p = self.progress;
 
-          const targetY = gsap.utils.interpolate(
-            BASE_Y + START_OFFSET,
-            BASE_Y + END_OFFSET,
-            p,
-          );
-          toPlaneY(targetY);
+          toShowcaseY(gsap.utils.interpolate(32, -16, p));
+          toShowcaseScale(gsap.utils.interpolate(0.9, 1.06, p));
 
-          const leftP = gsap.utils.clamp(0, 1, (p - 0.08) / 0.2);
+          const leftP = gsap.utils.clamp(0, 1, (p - 0.08) / 0.22);
           if (toLeftY) toLeftY(gsap.utils.interpolate(80, 0, leftP));
           if (toLeftOpacity) toLeftOpacity(leftP);
 
-          const rightP = gsap.utils.clamp(0, 1, (p - 0.12) / 0.2);
+          const rightP = gsap.utils.clamp(0, 1, (p - 0.14) / 0.22);
           if (toRightY) toRightY(gsap.utils.interpolate(80, 0, rightP));
           if (toRightOpacity) toRightOpacity(rightP);
 
@@ -187,12 +117,7 @@ export default function PlaneOutro() {
     }, sectionRef);
 
     return () => ctx.revert();
-  }, [isPlaneReady]);
-
-  const cameraPosition = isMobile
-    ? ([0, 5.2, 26] as const)
-    : ([0, 4.4, 15] as const);
-  const cameraFov = isMobile ? 42 : 28;
+  }, []);
 
   return (
     <section
@@ -208,33 +133,61 @@ export default function PlaneOutro() {
         />
 
         <div className="left-text" ref={leftTextRef}>
-          <h2>Belleza</h2>
-          <p>Cosmética botánica que viaja contigo</p>
+          <h2 className="bg-gradient-to-r from-[#7b3fc4] via-[#b469ff] to-[#d4a437] bg-clip-text text-transparent">
+            Belleza
+          </h2>
+          <p>Exhibición botánica SEYTÚ para tu piel</p>
         </div>
 
         <div className="right-text" ref={rightTextRef}>
-          <h2>Botánica</h2>
+          <h2 className="bg-gradient-to-r from-[#d4a437] via-[#b469ff] to-[#7b3fc4] bg-clip-text text-transparent">
+            Botánica
+          </h2>
         </div>
 
-        <Canvas
-          className="plane-canvas"
-          dpr={[1, 1.5]}
-          camera={{ position: cameraPosition, fov: cameraFov }}
+        {/* Exhibición Editorial de Modelos SEYTÚ (sin avión 3D) */}
+        <div
+          ref={showcaseRef}
+          className="pointer-events-none relative z-[5] flex h-full w-full items-center justify-center px-6"
         >
-          <ambientLight intensity={1.1} />
-          <directionalLight position={[6, 10, 8]} intensity={2.2} />
-          <directionalLight position={[-6, 8, 6]} intensity={1.0} />
-          <Suspense fallback={null}>
-            <PlaneModel
-              planeRef={planeRef}
-              onReady={() => setIsPlaneReady(true)}
-              isMobile={isMobile}
-            />
-          </Suspense>
-        </Canvas>
+          <div className="relative flex items-center justify-center gap-4 md:gap-7">
+            <div className="hidden h-[340px] w-[220px] overflow-hidden rounded-[120px] border border-[#d4a437]/40 bg-[#171123] shadow-2xl md:block">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/images/models/model-seytu-3.webp"
+                alt="Maquillaje Waterproof SEYTÚ"
+                className="h-full w-full object-cover object-top"
+              />
+            </div>
+
+            <div className="relative h-[460px] w-[300px] overflow-hidden rounded-[160px] border-2 border-[#d4a437]/65 bg-[#171123] shadow-[0_30px_90px_rgba(91,44,142,0.45)] sm:h-[520px] sm:w-[340px]">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/images/editorial/retrato-primer-1.webp"
+                alt="Modelo Editorial Marsey SEYTÚ"
+                className="h-full w-full object-cover object-top"
+              />
+              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0c0912]/90 via-[#0c0912]/35 to-transparent p-6 text-center text-white">
+                <div className="font-sans text-[11px] uppercase tracking-[0.22em] text-[#d4a437]">
+                  Colección Botánica · Costa Rica
+                </div>
+                <div className="mt-1 text-xl font-medium">
+                  Marsey · SEYTÚ
+                </div>
+              </div>
+            </div>
+
+            <div className="hidden h-[340px] w-[220px] overflow-hidden rounded-[120px] border border-[#d4a437]/40 bg-[#171123] shadow-2xl md:block">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/images/models/model-seytu-5.webp"
+                alt="Labial Mate SEYTÚ"
+                className="h-full w-full object-cover object-top"
+              />
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );
 }
-
-useGLTF.preload("/models/business-jet.glb");

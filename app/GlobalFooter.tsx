@@ -3,7 +3,6 @@
 import { useLayoutEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { Globe } from "@/components/ui/globe";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -68,10 +67,32 @@ export default function GlobalFooter() {
         <div className="mx-auto aspect-square w-[min(94vh,1020px)] translate-y-[-280px] rounded-full bg-purple-500/15 blur-3xl" />
       </div>
 
-      {/* Globe */}
-      <div className="absolute left-1/2 top-1/2 z-[11] -translate-x-1/2 -translate-y-1/2 translate-y-[-280px]">
-        <div className="aspect-square w-[min(92vh,1000px)]">
-          <Globe className="!inset-0" />
+      {/* Galería circular de varios rostros de modelos SEYTÚ (reemplaza el globo terráqueo) */}
+      <div className="pointer-events-none absolute left-1/2 top-1/2 z-[11] flex -translate-x-1/2 -translate-y-1/2 translate-y-[-140px] items-center justify-center gap-4 sm:gap-7">
+        <div className="hidden aspect-square w-[min(22vw,190px)] overflow-hidden rounded-full border border-purple-300/40 shadow-[0_0_50px_rgba(155,93,229,0.35)] sm:block">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/images/models/model-seytu-1.webp"
+            alt="Modelo SEYTÚ Tónico Hidratante"
+            className="h-full w-full object-cover object-top"
+          />
+        </div>
+        <div className="relative aspect-square w-[min(52vw,310px)] overflow-hidden rounded-full border-2 border-[#d4a437]/65 shadow-[0_0_90px_rgba(155,93,229,0.5)]">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/images/editorial/retrato-primer-2.webp"
+            alt="Rostro editorial Marsey SEYTÚ"
+            className="h-full w-full object-cover object-top"
+          />
+          <div className="absolute inset-0 rounded-full bg-gradient-to-t from-[#0c0912]/65 via-transparent to-purple-500/15" />
+        </div>
+        <div className="hidden aspect-square w-[min(22vw,190px)] overflow-hidden rounded-full border border-purple-300/40 shadow-[0_0_50px_rgba(155,93,229,0.35)] sm:block">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/images/models/model-seytu-4.webp"
+            alt="Modelo SEYTÚ OmniPlus Gel"
+            className="h-full w-full object-cover object-top"
+          />
         </div>
       </div>
 

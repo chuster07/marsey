@@ -93,7 +93,12 @@ export default function Hero() {
             heroCopyY = 100 * (1 - (progress - COPY_START) / (1 - COPY_START));
           }
 
-          gsap.set(heroCopy, { yPercent: heroCopyY });
+          gsap.set(heroCopy, {
+            yPercent: heroCopyY,
+            rotateX: (heroCopyY / 100) * 28,
+            scale: 1 - (heroCopyY / 100) * 0.12,
+            transformPerspective: 1000,
+          });
 
           if (fadeRef.current) {
             const fade = gsap.utils.clamp(
@@ -125,14 +130,33 @@ export default function Hero() {
         <div className="hero-fade" ref={fadeRef} />
 
         <div className="sky-container">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/sky.jpg" alt="" />
+          <div className="relative h-full w-full overflow-hidden bg-[#120b1f]">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/images/editorial/hero-serum-lavanda.webp"
+              alt="Exhibición Editorial Marsey SEYTÚ"
+              className="h-1/3 w-full object-cover object-top"
+            />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/images/editorial/retrato-primer-1.webp"
+              alt="Modelo SEYTÚ Primer Facial"
+              className="h-1/3 w-full object-cover object-top"
+            />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/images/editorial/modelo-sol-seytu.webp"
+              alt="Belleza Botánica SEYTÚ Costa Rica"
+              className="h-1/3 w-full object-cover object-top"
+            />
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#0c0912]/35 via-transparent to-[#0c0912]/55" />
+          </div>
         </div>
 
         <HeroCircularGallery ref={galleryRef} />
 
         <div className="hero-copy">
-          <h1>
+          <h1 className="bg-gradient-to-r from-[#f6e7ff] via-[#e2c2ff] to-[#f4d47c] bg-clip-text text-transparent drop-shadow-[0_6px_28px_rgba(12,9,18,0.85)]">
             Tu piel no pide exceso, sino precisión botánica. Fórmulas
             hipoalergénicas SEYTÚ creadas para nuestro clima, donde la
             luminosidad permanece intacta todo el día.
@@ -140,8 +164,55 @@ export default function Hero() {
         </div>
 
         <div className="window-container">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/window.png" alt="" />
+          <svg
+            viewBox="0 0 1440 900"
+            preserveAspectRatio="xMidYMid slice"
+            className="h-full w-full"
+            aria-hidden="true"
+          >
+            <defs>
+              <mask id="marsey-salon-arch">
+                <rect width="1440" height="900" fill="white" />
+                <rect
+                  x="500"
+                  y="110"
+                  width="440"
+                  height="680"
+                  rx="220"
+                  ry="220"
+                  fill="black"
+                />
+              </mask>
+            </defs>
+            <rect
+              width="1440"
+              height="900"
+              fill="#0c0912"
+              mask="url(#marsey-salon-arch)"
+            />
+            <rect
+              x="500"
+              y="110"
+              width="440"
+              height="680"
+              rx="220"
+              ry="220"
+              fill="none"
+              stroke="rgba(212, 164, 55, 0.55)"
+              strokeWidth="2.5"
+            />
+            <rect
+              x="488"
+              y="98"
+              width="464"
+              height="704"
+              rx="232"
+              ry="232"
+              fill="none"
+              stroke="rgba(201, 174, 245, 0.25)"
+              strokeWidth="1"
+            />
+          </svg>
         </div>
 
         <div className="hero-header">
